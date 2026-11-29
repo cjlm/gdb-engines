@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SponsorCTA from '../components/SponsorCTA.astro';
+import SponsorSlot from '../components/SponsorSlot.astro';
 import GraphSwitcher from '../components/graph/GraphSwitcher.astro';
 import SimilarityControls from '../components/graph/SimilarityControls.astro';
 import QueryLanguagesView from '../components/graph/QueryLanguagesView.astro';
@@ -56,7 +57,11 @@ const garphieldOrigin = import.meta.env.PUBLIC_GARPHIELD_ORIGIN ?? 'https://garp
         <h1>Graph Database Map</h1>
         <p id="model-description">{currentView.modelDescription}</p>
       </div>
-      <div class="graph-credit"><SponsorCTA compact /></div>
+      <div class="graph-sponsor">
+        {headerSponsor
+          ? <SponsorSlot sponsor={headerSponsor} placement="header" />
+          : <SponsorCTA compact />}
+      </div>
     </section>
 
     <section class="graph-stage" aria-label="Interactive graph visualization">
@@ -137,6 +142,10 @@ const garphieldOrigin = import.meta.env.PUBLIC_GARPHIELD_ORIGIN ?? 'https://garp
       overflow: hidden;
       color: var(--color-text);
       line-height: 1.55;
+    }
+
+    .graph-intro :global(.credit-slot) {
+      margin: 0;
     }
 
     .graph-intro :global(.credit-cta) {
@@ -284,6 +293,7 @@ const garphieldOrigin = import.meta.env.PUBLIC_GARPHIELD_ORIGIN ?? 'https://garp
       }
 
       .graph-heading,
+      .graph-sponsor,
       .graph-credit {
         width: calc(100% - 2rem);
         margin-inline: auto;
@@ -313,6 +323,7 @@ const garphieldOrigin = import.meta.env.PUBLIC_GARPHIELD_ORIGIN ?? 'https://garp
         overflow: visible;
       }
 
+      .graph-sponsor,
       .graph-stage,
       .graph-credit,
       .graph-fallback {
