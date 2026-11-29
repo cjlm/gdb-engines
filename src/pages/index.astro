@@ -89,13 +89,21 @@ const datasetJsonLd = JSON.stringify({
 
   <h1 class="sr-only">Graph Database Comparison — {databases.length}+ Engines</h1>
 
-  <div class:list={['mobile-credit-pane', headerSponsor && 'mobile-credit-pane--filled']}>
-    {headerSponsor
-      ? <SponsorSlot sponsor={headerSponsor} placement="header" />
-      : <SponsorCTA compact />}
-  </div>
-
+  <script is:inline>
+    // The sponsor bar spans the visible width while the table scrolls sideways under it.
+    // 100vw would include a classic vertical scrollbar, so the width comes from clientWidth.
+    const setViewportWidth = () =>
+      document.documentElement.style.setProperty(
+        '--viewport-width', `${document.documentElement.clientWidth}px`);
+    setViewportWidth();
+    addEventListener('resize', setViewportWidth);
+  </script>
   <main class="comparison-stage">
+    <div class:list={['credit-pane', headerSponsor && 'credit-pane--filled']}>
+      {headerSponsor
+        ? <SponsorSlot sponsor={headerSponsor} placement="header" />
+        : <SponsorCTA compact />}
+    </div>
     <table>
     <thead>
       <tr>
@@ -373,8 +381,13 @@ const datasetJsonLd = JSON.stringify({
 </Layout>
 
 <style>
-  .mobile-credit-pane {
+  .credit-pane {
     display: none;
+    position: sticky;
+    left: 0;
+    box-sizing: border-box;
+    width: var(--viewport-width, 100vw);
+    padding: 0.75rem;
   }
 
   .comparison-stage {
@@ -387,28 +400,19 @@ const datasetJsonLd = JSON.stringify({
     margin-top: 0;
   }
 
-  @media (max-width: 39rem) {
-    .mobile-credit-pane {
-      display: block;
-      padding: calc(var(--header-height) + 0.75rem) 0.75rem 0.75rem;
-    }
-
-    .comparison-stage {
-      padding-top: 0;
-    }
-  }
-
-  /* A live sponsor's bar sits above the table at every width. */
-  .mobile-credit-pane :global(.credit-slot) {
-    margin: 0;
-  }
-
-  .mobile-credit-pane--filled {
+  /* A live sponsor's bar sits above the table at every width; the CTA only on phones. It
+     stays pinned to the left edge while the table scrolls sideways. */
+  .credit-pane--filled {
     display: block;
-    padding: calc(var(--header-height) + 0.75rem) 0.75rem 0.75rem;
   }
 
-  .mobile-credit-pane--filled + .comparison-stage {
-    padding-top: 0;
+  @media (max-width: 39rem) {
+    .credit-pane {
+      display: block;
+    }
+  }
+
+  .credit-pane :global(.credit-slot) {
+    margin: 0;
   }
 </style>
