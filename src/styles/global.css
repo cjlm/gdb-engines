@@ -1293,6 +1293,10 @@ thead [role="tooltip"]::after {
   gap: 0.1rem;
   transition: color 0.15s;
 }
+.site-footer .ammil-leaf {
+  position: relative;
+  top: -0.125em;
+}
 .site-footer .ammil-link:hover {
   color: var(--color-text);
 }
