@@ -1282,6 +1282,24 @@ thead [role="tooltip"]::after {
 .site-footer a {
   color: var(--color-text-tertiary);
 }
+.site-footer .footer-copyright {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.site-footer .ammil-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.1rem;
+  transition: color 0.15s;
+}
+.site-footer .ammil-leaf {
+  position: relative;
+  top: -0.125em;
+}
+.site-footer .ammil-link:hover {
+  color: var(--color-text);
+}
 
 /* About page */
 .about-page {

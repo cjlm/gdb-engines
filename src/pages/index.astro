@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import AmmilLeaf from '../components/AmmilLeaf.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import DatabaseLogo from '../components/DatabaseLogo.astro';
 import SponsorCTA from '../components/SponsorCTA.astro';
@@ -333,6 +334,10 @@ const datasetJsonLd = JSON.stringify({
     <span>Last updated: {new Date().toISOString().split('T')[0]}</span>
     <span><a href="/rankings/">Rankings</a></span>
     <span><a href="/about/">About & Changelog</a></span>
+    <span class="footer-copyright">
+      &copy; {new Date().getFullYear()}
+      <a href="https://ammil.industries" class="ammil-link"><AmmilLeaf size={16} /> ammil industries</a>
+    </span>
   </footer>
 
   <dialog id="modal">
