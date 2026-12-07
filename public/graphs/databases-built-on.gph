@@ -291,7 +291,7 @@
             "group": "Graph database",
             "type": "Property Graph",
             "category": "Emerging",
-            "status": "active"
+            "status": "inactive"
           },
           {
             "id": "db:graphqlite",
@@ -611,7 +611,7 @@
             "group": "Graph database",
             "type": "RDF",
             "category": "Emerging",
-            "status": "inactive"
+            "status": "active"
           },
           {
             "id": "db:pg-ladybug",
@@ -721,7 +721,7 @@
             "group": "Graph database",
             "type": "Property Graph",
             "category": "Emerging",
-            "status": "active"
+            "status": "inactive"
           },
           {
             "id": "db:selene-db",
@@ -781,7 +781,7 @@
             "group": "Graph database",
             "type": "Property Graph",
             "category": "Established",
-            "status": "active"
+            "status": "inactive"
           },
           {
             "id": "db:turbolynx",
