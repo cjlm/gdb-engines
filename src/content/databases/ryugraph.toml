@@ -12,6 +12,8 @@ embeddable = true
 query_languages = ["openCypher"]
 released = "2025-10"
 category = "Emerging"
+status = "inactive"
+status_note = "No commits since January 2026; ryugraph.io no longer resolves and the vendor has moved to other products."
 gdotv_support = true
 
 [lineage.kuzu]
