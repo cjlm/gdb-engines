@@ -1433,6 +1433,13 @@ thead [role="tooltip"]::after {
   font-size: clamp(0.9375rem, 1.5vw, 1.0625rem);
   line-height: 1.7;
 }
+.db-featured {
+  margin: 0.75rem 0 0;
+  color: var(--color-text-tertiary);
+  font-size: 0.875rem;
+}
+.db-featured a { color: var(--color-text-secondary); }
+.db-featured a:hover { color: var(--color-brand-accent); }
 .db-actions {
   display: flex;
   flex-wrap: wrap;
