@@ -47,3 +47,53 @@ test("matches an alias like the name", () => {
   const map = mentionsByEngine([{ id: "a", body: "the successor to [KuzuDB](https://github.com/kuzudb/kuzu)" }], engines);
   assert.deepEqual(ids(map, "kuzu"), ["a"]);
 });
+
+const { featuresByEngine } = await import("./blog-mentions.ts");
+const post = (id, title, body) => ({ id, title, body });
+
+test("features an engine named in the title, however rarely the body names it", () => {
+  const body = "Mostly about DuckDB. DuckDB. DuckDB.";
+  const map = featuresByEngine([post("a", "How Neo4j got here", body)], engines);
+  assert.deepEqual(ids(map, "neo4j"), ["a"]);
+});
+
+test("matches the title by alias but never by a link-only name", () => {
+  const posts = [post("a", "KuzuDB after Kuzu", ""), post("b", "Traverse the graph", "")];
+  const map = featuresByEngine(posts, engines);
+  assert.deepEqual(ids(map, "kuzu"), ["a"]);
+  assert.deepEqual(ids(map, "traverse"), []);
+});
+
+test("features an engine with a quarter of the post's mentions", () => {
+  const body = ["LadybugDB", "Neo4j", "DuckDB", "Kuzu"].map((name) => `${name}. `.repeat(3)).join("");
+  const map = featuresByEngine([post("a", "Round-up", body)], engines);
+  assert.deepEqual(ids(map, "ladybugdb"), ["a"]);
+  assert.deepEqual(ids(map, "kuzu"), ["a"]);
+});
+
+test("does not feature an engine below a quarter of the mentions", () => {
+  const body = "LadybugDB, LadybugDB, LadybugDB. " + "Neo4j. ".repeat(10);
+  const map = featuresByEngine([post("a", "Round-up", body)], engines);
+  assert.deepEqual(ids(map, "ladybugdb"), []);
+  assert.deepEqual(ids(map, "neo4j"), ["a"]);
+});
+
+test("needs three mentions even when the engine is the only one named", () => {
+  const body = "LadybugDB and [LadybugDB](/db/ladybugdb/).";
+  const map = featuresByEngine([post("a", "Notes", body)], engines);
+  assert.deepEqual(ids(map, "ladybugdb"), ["a"]);
+  const twice = featuresByEngine([post("b", "Notes", "LadybugDB and LadybugDB.")], engines);
+  assert.deepEqual(ids(twice, "ladybugdb"), []);
+});
+
+test("counts profile links and leaves fenced code out", () => {
+  const body = "See [the extension](/db/apache-age/) and [AGE](/db/apache-age/), then Apache AGE.\n"
+    + "```\nNeo4j Neo4j Neo4j Neo4j\n```\n";
+  const map = featuresByEngine([post("a", "Postgres", body)], engines);
+  assert.deepEqual(ids(map, "apache-age"), ["a"]);
+  assert.deepEqual(ids(map, "neo4j"), []);
+});
+
+test("features nothing in a post that names no engine", () => {
+  assert.equal(featuresByEngine([post("a", "Graph theory", "Nodes and edges.")], engines).size, 0);
+});
