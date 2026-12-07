@@ -25,7 +25,7 @@ value = "2020"
 confidence = "high"
 method = "repo"
 checked = "2026-08-02"
-notes = "Confirms current value; the introducing paper was published in March 2020, a year before the GitHub repository (created 2021-02-23) was pushed, so the paper is the correct first-availability marker rather than the repo date."
+notes = "Confirms current value; the introducing paper was published in March 2020, a year before the GitHub repository (created 2021-02-23) was pushed. The paper date is the correct first-availability marker."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/thu-pacman/LiveGraph/master/README.md"

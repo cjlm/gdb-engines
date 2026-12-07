@@ -36,7 +36,7 @@ export const PROTOCOLS = [
 export type Protocol = (typeof PROTOCOLS)[number];
 
 export const protocolDescriptions: Record<Protocol, string> = {
-  'Bolt': 'Neo4j’s binary protocol. Shared by the Neo4j-compatible family, so their drivers interchange.',
+  'Bolt': 'Neo4j’s binary protocol, shared by the Neo4j-compatible family. Their drivers interchange.',
   'HTTP/REST': 'A general HTTP/JSON API.',
   'SPARQL Protocol': 'SPARQL 1.1 query and update over HTTP — the standard RDF store interface.',
   'Gremlin (WebSocket)': 'Apache TinkerPop Gremlin Server over WebSocket.',

@@ -84,7 +84,7 @@ value = false
 confidence = "high"
 method = "repo"
 checked = "2026-11-03"
-notes = "pgGraph is a PostgreSQL extension, so it runs inside the PostgreSQL server rather than the client process."
+notes = "pgGraph is a PostgreSQL extension that runs inside the PostgreSQL server and outside the client process."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/Evokoa/pgGraph/main/README.md"

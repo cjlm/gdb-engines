@@ -54,7 +54,7 @@ value = "C++"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "GraphScope's own docs describe its core analytics execution engine (GAE, built on GRAPE) as written in C++, with Java and Python exposed via FFI; the codebase is genuinely split across C++, Rust and Java (GitHub byte counts are close between the three), so this reflects the engine the project leads with rather than a single unambiguous answer. Matches the current catalogue value."
+notes = "GraphScope's own docs describe its core analytics execution engine (GAE, built on GRAPE) as written in C++, with Java and Python exposed via FFI; the codebase is split across C++, Rust and Java (GitHub byte counts are close between the three). This value reflects the engine the project leads with; no single unambiguous answer exists. Matches the current catalogue value."
 
   [[claims.sources]]
   url = "https://graphscope.io/docs/latest/analytical_engine/overview_and_architecture"
@@ -84,7 +84,7 @@ value = false
 confidence = "medium"
 method = "repo"
 checked = "2026-11-03"
-notes = "The Python package is a client: creating a session launches a separate coordinator that manages the back-end engines, so the engine does not run inside the application process."
+notes = "The Python package is a client: creating a session launches a separate coordinator that manages the back-end engines. The engine does not run inside the application process."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/alibaba/GraphScope/main/README.md"

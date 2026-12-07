@@ -25,7 +25,7 @@ value = "2026-05"
 confidence = "high"
 method = "api"
 checked = "2026-08-02"
-notes = "GitHub repo creation date; this is a brand-new project (no prior life elsewhere), so it stands in reliably for first public availability. Confirms current value."
+notes = "GitHub repo creation date; this is a brand-new project (no prior life elsewhere). The date stands in reliably for first public availability. Confirms current value."
 
   [[claims.sources]]
   url = "https://api.github.com/repos/querygraph/grust"

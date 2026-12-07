@@ -10,7 +10,7 @@ value = ["Bolt", "HTTP/REST"]
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-07-31"
-notes = "DozerDB is Neo4j Community compiled from source with the plugin dropped in lib/, so it inherits Neo4j's unmodified Bolt (7687) and HTTP (7474) protocols."
+notes = "DozerDB is Neo4j Community compiled from source with the plugin dropped in lib/. It inherits Neo4j's unmodified Bolt (7687) and HTTP (7474) protocols."
 
   [[claims.sources]]
   url = "https://dozerdb.org/"
@@ -47,7 +47,7 @@ value = "2023"
 confidence = "medium"
 method = "api"
 checked = "2026-08-02"
-notes = "No tagged releases are published through the GitHub API, so this rests on the repository appearing publicly in July 2023 — a floor for first availability rather than a release date."
+notes = "No tagged releases are published through the GitHub API, and the project has no known release date. This date rests on the repository appearing publicly in July 2023, a floor for first availability."
 
   [[claims.sources]]
   url = "https://api.github.com/repos/DozerDB/dozerdb-plugin"

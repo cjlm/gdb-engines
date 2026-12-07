@@ -98,7 +98,7 @@ value = false
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-11-03"
-notes = "SAP HANA is a database server; SAP HANA Cloud is sold as a database as a service, so applications connect over the network."
+notes = "SAP HANA is a database server; SAP HANA Cloud is sold as a database as a service. Applications connect over the network."
 
   [[claims.sources]]
   url = "https://web.archive.org/web/2025id_/https://www.sap.com/products/data-cloud/hana.html"

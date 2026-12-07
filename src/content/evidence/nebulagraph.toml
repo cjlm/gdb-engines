@@ -10,7 +10,7 @@ value = ["Thrift"]
 confidence = "high"
 method = "repo"
 checked = "2026-07-31"
-notes = "Client<->graphd RPC runs on fbthrift; found no evidence of a client-facing gRPC channel, so dropped from draft."
+notes = "Client<->graphd RPC runs on fbthrift; found no evidence of a client-facing gRPC channel. gRPC was dropped from the draft."
 
   [[claims.sources]]
   url = "https://nebula-graph.io/posts/nebula-graph-source-code-reading-07"

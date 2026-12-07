@@ -10,7 +10,7 @@ value = ["gRPC", "HTTP/REST"]
 confidence = "high"
 method = "repo"
 checked = "2026-08-01"
-notes = "Akutan's API server source (http.go) registers a real client-facing HTTP surface (POST /q for queries, plus /stats, /factStats, /profile, /metrics, /viewreg) on port 9988 alongside the FactStore gRPC service on port 9987; this is a documented, general-purpose dual API, not admin-only, so HTTP/REST belongs alongside gRPC (pass B). Pass A's gRPC-only answer misses the query-capable HTTP path. Project is archived/unmaintained."
+notes = "Akutan's API server source (http.go) registers a real client-facing HTTP surface (POST /q for queries, plus /stats, /factStats, /profile, /metrics, /viewreg) on port 9988 alongside the FactStore gRPC service on port 9987; this is a documented, general-purpose dual API that serves queries as well as admin calls. HTTP/REST belongs alongside gRPC (pass B). Pass A's gRPC-only answer misses the query-capable HTTP path. Project is archived/unmaintained."
 
   [[claims.sources]]
   url = "https://github.com/eBay/akutan/blob/master/README.md"

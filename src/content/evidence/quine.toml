@@ -33,7 +33,7 @@ value = "MIT + Commons Clause"
 confidence = "high"
 method = "repo"
 checked = "2026-08-02"
-notes = "Confirmed directly from the repository's LICENSE file. SPDX has no combined identifier for MIT-plus-Commons-Clause, so the value follows the catalogue's existing convention; the permissive MIT grant is restricted by the Commons Clause condition, which forbids selling or commercially hosting the software."
+notes = "Confirmed directly from the repository's LICENSE file. SPDX has no combined identifier for MIT-plus-Commons-Clause. The value follows the catalogue's existing convention; the permissive MIT grant is restricted by the Commons Clause condition, which forbids selling or commercially hosting the software."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/thatdot/quine/main/LICENSE"

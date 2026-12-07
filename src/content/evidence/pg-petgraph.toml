@@ -55,7 +55,7 @@ value = false
 confidence = "high"
 method = "repo"
 checked = "2026-11-03"
-notes = "pg_petgraph is a PostgreSQL extension (CREATE EXTENSION), so it runs inside a PostgreSQL server, not in the client process."
+notes = "pg_petgraph is a PostgreSQL extension (CREATE EXTENSION) that runs inside a PostgreSQL server and outside the client process."
 
   [[claims.sources]]
   url = "https://github.com/alitrack/pg_petgraph"

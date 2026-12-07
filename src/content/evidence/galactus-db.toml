@@ -129,7 +129,7 @@ value = 0
 confidence = "low"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. No public issue tracker, forum or engine repository exists to measure; only the client drivers are public. Nothing on the site states a community size, so there is nothing to quote."
+notes = "Vendor self-assessed in PR #144. No public issue tracker, forum or engine repository exists to measure; only the client drivers are public. Nothing on the site states a community size to quote."
 
 [[claims]]
 field = "features.open_source"
@@ -250,7 +250,7 @@ value = 1
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. Station, the desktop app, runs the database on Windows. Ambiguous: the server image itself is Linux only, so counting the server alone would score 0.5."
+notes = "Vendor self-assessed in PR #144. Station, the desktop app, runs the database on Windows. Ambiguous: the server image itself is Linux only. Counting the server alone would score 0.5."
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/station"
@@ -287,7 +287,7 @@ value = 1
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. On Galactus Cloud the vendor installs updates in a maintenance window. Ambiguous: the self-hosted server has no automatic updates, so scoring it alone would give 0."
+notes = "Vendor self-assessed in PR #144. On Galactus Cloud the vendor installs updates in a maintenance window. Ambiguous: the self-hosted server has no automatic updates. Scoring it alone would give 0."
 
   [[claims.sources]]
   url = "https://galactusdb.com/legal/cloud-terms"
@@ -302,7 +302,7 @@ value = 0
 confidence = "low"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. Not claimed by the vendor, and no page describes a client-side cache, so there is nothing to quote."
+notes = "Vendor self-assessed in PR #144. Not claimed by the vendor, and no page describes a client-side cache to quote."
 
 [[claims]]
 field = "features.data_versioning_support"
@@ -310,7 +310,7 @@ value = 0
 confidence = "low"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. Not claimed by the vendor. Snapshot reads and change streams exist but no page describes versioned data or history queries, so there is nothing to quote."
+notes = "Vendor self-assessed in PR #144. Not claimed by the vendor. Snapshot reads and change streams exist, but no page describes versioned data or history queries to quote."
 
 [[claims]]
 field = "features.live_backups"
@@ -369,7 +369,7 @@ value = 1
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-20"
-notes = "Vendor self-assessed. Nebula Cluster shards a database's property values across groups of servers (property shards), so that a database can be larger than one server's disk. Only the property values are sharded: the graph's structure and its indexes stay together on one group of servers, each of which holds a full copy of them. Property shards are a preview in Nebula 3.0.0-alpha.1, turned on by a setting. Nebula Cluster is in early access from 19 November 2026, by arrangement with the vendor, and is not in the public image. A rubric that requires the structure to be sharded too, or a generally released feature, would score 0."
+notes = "Vendor self-assessed. Nebula Cluster shards a database's property values across groups of servers (property shards). A database can be larger than one server's disk. Only the property values are sharded: the graph's structure and its indexes stay together on one group of servers, each of which keeps a full copy of the structure and indexes. Property shards are a preview in Nebula 3.0.0-alpha.1, turned on by a setting. Nebula Cluster is in early access from 19 November 2026, by arrangement with the vendor, and is not in the public image. A rubric that requires the structure to be sharded too, or a generally released feature, would score 0."
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/nebula/property-shards"
@@ -536,7 +536,7 @@ value = 0
 confidence = "low"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. Not claimed by the vendor; the drivers documentation describes no object-graph mapper, so there is nothing to quote."
+notes = "Vendor self-assessed in PR #144. Not claimed by the vendor, and the drivers documentation describes no object-graph mapper to quote."
 
 [[claims]]
 field = "features.reactive_programming"
@@ -544,7 +544,7 @@ value = 0
 confidence = "low"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. Not claimed by the vendor; no page describes a reactive driver API, so there is nothing to quote."
+notes = "Vendor self-assessed in PR #144. Not claimed by the vendor, and no page describes a reactive driver API to quote."
 
 [[claims]]
 field = "features.documentation_up_to_date"
@@ -679,7 +679,7 @@ value = 0
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. Writes to a database run one at a time and readers never wait for them, so there are no object-level locks."
+notes = "Vendor self-assessed in PR #144. Writes to a database run one at a time and readers never wait for writes. The database has no object-level locks."
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/operations/transactions"
@@ -791,7 +791,7 @@ value = 1
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. A built-in procedure library (graph algorithms, APOC utilities, scheduling, backup, administration) runs in the server and is called with CALL. Ambiguous: users cannot define their own procedures, so a rubric requiring user-defined procedures would score 0."
+notes = "Vendor self-assessed in PR #144. A built-in procedure library (graph algorithms, APOC utilities, scheduling, backup, administration) runs in the server and is called with CALL. Ambiguous: users cannot define their own procedures. A rubric requiring user-defined procedures would score 0."
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/reference/procedures"
@@ -806,7 +806,7 @@ value = 1
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. Subscriptions with selectors are trigger queues that deliver named label, property and relationship changes to consumers. Ambiguous: they deliver events and run no code in the server, so a rubric requiring server-side trigger code would score 0."
+notes = "Vendor self-assessed in PR #144. Subscriptions with selectors are trigger queues that deliver named label, property and relationship changes to consumers. Ambiguous: they deliver events and run no code in the server. A rubric requiring server-side trigger code would score 0."
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/operations/subscriptions"
@@ -851,7 +851,7 @@ value = 1
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-17"
-notes = "Vendor self-assessed in PR #144. On Galactus Cloud disks and backups are encrypted at rest; TLS is available on every connection. Ambiguous: the self-hosted server has no documented at-rest encryption, so scoring it alone would give 0."
+notes = "Vendor self-assessed in PR #144. On Galactus Cloud disks and backups are encrypted at rest; TLS is available on every connection. Ambiguous: the self-hosted server has no documented at-rest encryption. Scoring it alone would give 0."
 
   [[claims.sources]]
   url = "https://galactusdb.com/legal/data-processing"

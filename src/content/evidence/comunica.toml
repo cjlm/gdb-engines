@@ -77,7 +77,7 @@ value = true
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-03"
-notes = "Comunica is a JavaScript library that runs inside Node.js applications or client-side in browsers, so the query engine executes in the application's process."
+notes = "Comunica is a JavaScript library that runs inside Node.js applications or client-side in browsers. The query engine executes in the application's process."
 
   [[claims.sources]]
   url = "https://comunica.dev/docs/query/getting_started/query_browser_app/"
