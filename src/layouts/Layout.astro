@@ -1,6 +1,7 @@
 ---
 import IconDefs from '../components/IconDefs.astro';
 import { getDatabaseCount } from '../lib/database-count';
+import selineLoader from '../scripts/seline-loader.js?raw';
 
 interface Props {
   title: string;
@@ -77,11 +78,11 @@ const siteSchema = JSON.stringify({
     ))}
     {selineToken && (
       <script
-        id="seline-script"
-        src="https://sln.gdb-engines.com/ennui.js"
+        is:inline
+        data-src="https://sln.gdb-engines.com/ennui.js"
         data-api-host="https://sln.gdb-engines.com"
         data-token={selineToken}
-        async
+        set:html={selineLoader}
       />
     )}
     <script is:inline>
