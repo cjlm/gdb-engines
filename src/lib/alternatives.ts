@@ -10,10 +10,12 @@
  * 2. The same kind, then the same primary deployment shape (an embedded database and a library
  *    both run in the application's process), then an engine that only shares a shape as a second
  *    mode (a server database that can also run embedded, on an embedded engine's page).
- * 3. Shared query languages and shared client protocols, each value weighted by how rare it is
- *    in the catalogue, as in scripts/lib/similarity.mjs. Between engines that both run in the
+ * 3. Overlap: sharing both a client protocol and a query language, ahead of sharing only one.
+ * 4. Overall rank, so the established engines a team would look at first lead each group.
+ * 5. Shared query languages and client protocols, each value weighted by how rare it is in the
+ *    catalogue, as in scripts/lib/similarity.mjs. Between engines that both run in the
  *    application's process, a shared implementation language counts too.
- * 4. Overall rank, then name.
+ * 6. Name.
  *
  * A candidate needs lineage, a shared query language or a shared protocol to be listed at all.
  */
@@ -188,13 +190,14 @@ const list = (values: string[]): string => values.join(' and ');
 interface Scored extends Alternative {
   tier: number;
   kinship: number;
+  overlap: number;
   score: number;
   rank: number;
 }
 
 /**
- * Up to `limit` alternatives for every engine, keyed by slug. `ranks` holds overall ranks for
- * breaking ties; unranked engines sort after ranked ones.
+ * Up to `limit` alternatives for every engine, keyed by slug. `ranks` holds overall ranks;
+ * unranked engines sort after ranked ones.
  */
 export function alternativesByEngine(
   engines: AlternativeEngine[],
@@ -242,6 +245,7 @@ export function alternativesByEngine(
       }),
       tier: descent?.tier ?? 0,
       kinship,
+      overlap: Number(sharedLanguages.length > 0) + Number(sharedProtocols.length > 0),
       score: weightOf(sharedLanguages, languageWeights)
         + weightOf(sharedProtocols, protocolWeights)
         + weightOf(implementation, implementationWeights),
@@ -257,8 +261,9 @@ export function alternativesByEngine(
       .sort((a, b) =>
         b.tier - a.tier
         || b.kinship - a.kinship
-        || b.score - a.score
+        || b.overlap - a.overlap
         || a.rank - b.rank
+        || b.score - a.score
         || a.name.localeCompare(b.name))
       .slice(0, limit)
       .map(({ slug, name, reason }) => ({ slug, name, reason }));

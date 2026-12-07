@@ -137,7 +137,7 @@ test("deployment shapes must match", () => {
   assert.deepEqual(slugs(engines, "engine"), []);
 });
 
-test("rarer shared values outrank common ones", () => {
+test("between equally ranked engines, rarer shared values come first", () => {
   const sql = { queryLanguages: ["SQL"] };
   const common = Array.from({ length: 6 }, (_, i) => engine(`sql${i}`, sql));
   const engines = [
@@ -147,6 +147,30 @@ test("rarer shared values outrank common ones", () => {
     engine("rel", { name: "Z", queryLanguages: ["Rel"] }),
   ];
   assert.deepEqual(slugs(engines, "page").slice(0, 2), ["rel", "sql"]);
+});
+
+test("a highly ranked engine with a broader, common overlap beats a rare-language match", () => {
+  const bolt = { queryLanguages: ["Cypher"], protocols: ["Bolt"] };
+  const engines = [
+    ...Array.from({ length: 3 }, (_, i) => engine(`bolt${i}`, bolt)),
+    engine("page", { queryLanguages: ["Cypher", "GQL"], protocols: ["Bolt"] }),
+    engine("popular", { name: "Popular", ...bolt }),
+    engine("niche", { name: "Niche", queryLanguages: ["GQL"] }),
+  ];
+  const ranks = new Map([["popular", 2], ["niche", 140]]);
+  assert.deepEqual(slugs(engines, "page", ranks), ["popular", "bolt0", "bolt1", "bolt2", "niche"]);
+});
+
+test("with the same kind of overlap, overall rank beats rarer shared values", () => {
+  const engines = [
+    ...Array.from({ length: 6 }, (_, i) => engine(`cypher${i}`, CYPHER)),
+    engine("page", { queryLanguages: ["Cypher", "GQL"], protocols: ["Bolt"] }),
+    engine("memgraph", { name: "Memgraph", queryLanguages: ["Cypher"], protocols: ["Bolt"] }),
+    engine("broad", { name: "Broad", queryLanguages: ["Cypher", "GQL"], protocols: ["Bolt"] }),
+  ];
+  const ranks = new Map([["memgraph", 3], ["broad", 40]]);
+  assert.deepEqual(slugs(engines, "page", ranks).slice(0, 2), ["memgraph", "broad"]);
+  assert.deepEqual(slugs(engines, "page").slice(0, 2), ["broad", "memgraph"]);
 });
 
 test("query languages compare by canonical label", () => {
