@@ -14,31 +14,37 @@ let defaultFaviconBytes: Buffer | null = null;
 let githubFaviconBytes: Buffer | null = null;
 
 async function getDefaultFavicon(): Promise<Buffer> {
-  if (!defaultFaviconBytes) {
-    try {
-      defaultFaviconBytes = await EleventyFetch(
-        `https://www.google.com/s2/favicons?sz=${FAVICON_SIZE}&domain=this-domain-does-not-exist-xyz123.invalid`,
-        { duration: '30d', type: 'buffer', directory: '.cache/favicons' }
-      );
-    } catch {
-      defaultFaviconBytes = Buffer.alloc(0);
-    }
+  if (defaultFaviconBytes !== null) return defaultFaviconBytes;
+  // Assigned through a local because narrowing on a module-scoped `let` is discarded
+  // across the await, so returning the variable directly reads as Buffer | null.
+  let bytes: Buffer;
+  try {
+    bytes = await EleventyFetch(
+      `https://www.google.com/s2/favicons?sz=${FAVICON_SIZE}&domain=this-domain-does-not-exist-xyz123.invalid`,
+      { duration: '30d', type: 'buffer', directory: '.cache/favicons' }
+    );
+  } catch {
+    bytes = Buffer.alloc(0);
   }
-  return defaultFaviconBytes;
+  defaultFaviconBytes = bytes;
+  return bytes;
 }
 
 async function getGitHubFavicon(): Promise<Buffer> {
-  if (!githubFaviconBytes) {
-    try {
-      githubFaviconBytes = await EleventyFetch(
-        `https://www.google.com/s2/favicons?sz=${FAVICON_SIZE}&domain=github.com`,
-        { duration: '30d', type: 'buffer', directory: '.cache/favicons' }
-      );
-    } catch {
-      githubFaviconBytes = Buffer.alloc(0);
-    }
+  if (githubFaviconBytes !== null) return githubFaviconBytes;
+  // Assigned through a local because narrowing on a module-scoped `let` is discarded
+  // across the await, so returning the variable directly reads as Buffer | null.
+  let bytes: Buffer;
+  try {
+    bytes = await EleventyFetch(
+      `https://www.google.com/s2/favicons?sz=${FAVICON_SIZE}&domain=github.com`,
+      { duration: '30d', type: 'buffer', directory: '.cache/favicons' }
+    );
+  } catch {
+    bytes = Buffer.alloc(0);
   }
-  return githubFaviconBytes;
+  githubFaviconBytes = bytes;
+  return bytes;
 }
 
 async function fetchGoogleFavicon(hostname: string): Promise<Buffer | null> {

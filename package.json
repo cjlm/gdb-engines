@@ -16,6 +16,7 @@
     "dev": "astro dev",
     "prebuild": "npm run favicons && npm run graphs && npm run check-evidence && npm run sync-blog",
     "build": "astro build",
+    "typecheck": "astro sync && tsc --noEmit",
     "postbuild": "node scripts/check-internal-links.mjs",
     "preview": "astro preview",
     "astro": "astro"
@@ -33,6 +34,7 @@
     "smol-toml": "1.6.0"
   },
   "devDependencies": {
+    "@types/d3-shape": "3.2.0",
     "astro-agent-annotate": "^0.0.2"
   }
 }
