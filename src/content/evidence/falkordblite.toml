@@ -17,29 +17,36 @@ notes = "Auto-manages an embedded Redis server with the FalkorDB module (RESP pr
   title = "FalkorDB/falkordblite"
   quote = "It provides a built-in Redis server with FalkorDB module that is automatically installed, configured and managed when the bindings are used."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
 
 [[claims]]
 field = "license"
-value = "SSPL-1.0"
+value = "SSPL-1.0 OR AGPL-3.0-only"
 confidence = "high"
 method = "repo"
-checked = "2026-08-02"
-notes = "Confirms current value for the graph engine itself: falkordblite's own wrapper code (a redislite fork) is BSD-3-Clause per its LICENSE.txt/README, but it downloads and bundles the FalkorDB module, which is licensed under the Server Side Public License (SSPL-1.0); that is what actually implements the graph database."
+checked = "2026-12-07"
+notes = "Licensed for the graph engine itself: falkordblite's own wrapper code (a redislite fork) is BSD-3-Clause, but it bundles the FalkorDB module, which implements the graph database. Since FalkorDB's 2026-11-22 relicensing, falkordblite's README lists that module as a choice of SSPLv1 or AGPLv3, and its setup.cfg licence expression includes (SSPL-1.0 OR AGPL-3.0-only)."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/FalkorDB/falkordb/master/LICENSE.txt"
-  title = "LICENSE.txt"
-  quote = "Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed."
+  url = "https://raw.githubusercontent.com/FalkorDB/falkordblite/master/README.md"
+  title = "FalkorDBLite README"
+  quote = "| FalkorDB module (`falkordb.so`) | Your choice of [SSPLv1]"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
 
   [[claims.sources]]
-  url = "https://github.com/FalkorDB/falkordblite"
-  title = "FalkorDB/falkordblite"
-  quote = "FalkorDBLite is Free software under the New BSD license, see LICENSE.txt for details."
+  url = "https://raw.githubusercontent.com/FalkorDB/falkordblite/master/README.md"
+  title = "FalkorDBLite README"
+  quote = "The FalkorDBLite Python wrapper is licensed under the [BSD 3-Clause License]"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
+
+  [[claims.sources]]
+  url = "https://raw.githubusercontent.com/FalkorDB/falkordblite/master/setup.cfg"
+  title = "setup.cfg"
+  quote = "(SSPL-1.0 OR AGPL-3.0-only)"
+  verified = "matched"
+  checked = "2026-12-08"
 
 [[claims]]
 field = "released"
@@ -54,7 +61,7 @@ notes = "Confirms current value; GitHub repo created 2025-10-12, and the first P
   title = "falkordblite"
   quote = "\"created_at\": \"2025-10-12T18:35:54Z\","
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
 
 [[claims]]
 field = "implementation_language"
@@ -69,7 +76,7 @@ notes = "Confirms current value for the distributed package itself: the falkordb
   title = "FalkorDB/falkordblite"
   quote = "FalkorDBLite is a self-contained Python interface to the FalkorDB graph database."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
 
 [[claims]]
 field = "lineage.redisgraph-falkordb.relation"
@@ -83,7 +90,7 @@ checked = "2026-09-23"
   title = "FalkorDB/falkordblite"
   quote = "FalkorDBLite is a self-contained Python interface to the FalkorDB graph database."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
 
 [[claims]]
 field = "embeddable"
@@ -98,11 +105,11 @@ notes = "FalkorDBLite is a Python package that starts, configures and stops a bu
   title = "FalkorDBLite README"
   quote = "FalkorDBLite combines the power of Redis and FalkorDB graph database in an embedded Python package."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/FalkorDB/falkordblite/master/README.md"
   title = "FalkorDBLite README"
   quote = "It provides a built-in Redis server with FalkorDB module that is automatically installed, configured and managed when the bindings are used."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"

@@ -19,9 +19,10 @@ const EXPECTED = {
   "AGPL-3.0": "Copyleft",
   "OSL-3.0": "Copyleft",
   "GPL-3.0 OR AGPL-3.0": "Copyleft",
-  "LGPL-2.1 OR GPL-2.0 OR Apache-2.0": "Copyleft",
-  "GPL-1.0-or-later OR Artistic-1.0-Perl": "Copyleft",
-  "Artistic-1.0-Perl OR GPL-1.0-or-later": "Copyleft",
+  "LGPL-2.1 OR GPL-2.0 OR Apache-2.0": "Permissive",
+  "GPL-1.0-or-later OR Artistic-1.0-Perl": "Permissive",
+  "Artistic-1.0-Perl OR GPL-1.0-or-later": "Permissive",
+  "SSPL-1.0 OR AGPL-3.0-only": "Copyleft",
   "Proprietary": "Proprietary",
   "BUSL-1.1": "Other",
   "SSPL-1.0": "Other",
@@ -42,16 +43,50 @@ test("classifies every catalogue licence", () => {
   }
 });
 
+test("an OR expression takes the most open of its options, in any order", () => {
+  assert.equal(licenseTier("SSPL-1.0 OR AGPL-3.0-only"), "Copyleft");
+  assert.equal(licenseTier("AGPL-3.0-only OR SSPL-1.0"), "Copyleft");
+  assert.equal(licenseTier("BUSL-1.1 OR MIT"), "Permissive");
+  assert.equal(licenseTier("Proprietary OR SSPL-1.0"), "Other");
+  assert.equal(licenseTier("BUSL-1.1 OR Elastic-2.0"), "Other");
+});
+
+test("an AND expression is not a choice: it takes the least open of its parts", () => {
+  assert.equal(licenseTier("MIT AND SSPL-1.0"), "Other");
+  assert.equal(licenseTier("SSPL-1.0 AND MIT"), "Other");
+  assert.equal(licenseTier("Apache-2.0 AND GPL-3.0"), "Copyleft");
+  assert.equal(licenseTier("MIT AND BSD-3-Clause"), "Permissive");
+});
+
+test("AND binds tighter than OR, and parentheses group", () => {
+  assert.equal(licenseTier("MIT AND SSPL-1.0 OR AGPL-3.0-only"), "Copyleft");
+  assert.equal(licenseTier("MIT AND (SSPL-1.0 OR AGPL-3.0-only)"), "Copyleft");
+  assert.equal(licenseTier("(MIT OR SSPL-1.0) AND BUSL-1.1"), "Other");
+  assert.equal(
+    licenseTier("BSD-3-Clause AND (SSPL-1.0 OR AGPL-3.0-only) AND (LicenseRef-RSALv2 OR SSPL-1.0 OR AGPL-3.0-only)"),
+    "Copyleft",
+  );
+});
+
+test("WITH exceptions and non-SPDX phrases stay one licence", () => {
+  assert.equal(licenseTier("Apache-2.0 WITH LLVM-exception"), "Permissive");
+  assert.equal(licenseTier("GPL-3.0-or-later WITH GCC-exception-3.1"), "Copyleft");
+  assert.equal(licenseTier("MIT + Commons Clause OR SSPL-1.0"), "Other");
+});
+
 test("source-available licences are not open source", () => {
   for (const license of ["BUSL-1.1", "BSL-1.1", "SSPL-1.0", "Elastic-2.0", "ELv2", "MIT + Commons Clause"]) {
     assert.equal(isOpenSource(license), false, license);
   }
+  assert.equal(isOpenSource("MIT AND SSPL-1.0"), false);
   assert.equal(isOpenSource("Proprietary"), false);
   assert.equal(isOpenSource(null), false);
 });
 
 test("permissive and copyleft licences are open source", () => {
-  for (const license of ["Apache-2.0", "MIT OR Apache-2.0", "GPL-3.0", "AGPL-3.0"]) {
+  for (const license of [
+    "Apache-2.0", "MIT OR Apache-2.0", "GPL-3.0", "AGPL-3.0", "GPL-3.0 OR AGPL-3.0", "SSPL-1.0 OR AGPL-3.0-only",
+  ]) {
     assert.equal(isOpenSource(license), true, license);
   }
 });

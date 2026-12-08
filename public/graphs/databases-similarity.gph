@@ -606,7 +606,7 @@
             "kind": "embedded",
             "category": "Emerging",
             "status": "active",
-            "license": "SSPL-1.0",
+            "license": "SSPL-1.0 OR AGPL-3.0-only",
             "implementationLanguage": "Python",
             "queryLanguages": "openCypher",
             "embeddable": true
@@ -1685,7 +1685,7 @@
             "kind": "database",
             "category": "Established",
             "status": "active",
-            "license": "SSPL-1.0",
+            "license": "SSPL-1.0 OR AGPL-3.0-only",
             "implementationLanguage": "C",
             "queryLanguages": "openCypher",
             "embeddable": false
