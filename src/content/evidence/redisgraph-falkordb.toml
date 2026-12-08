@@ -39,7 +39,7 @@ value = "SSPL-1.0 OR AGPL-3.0-only"
 confidence = "high"
 method = "repo"
 checked = "2026-12-07"
-notes = "FalkorDB relicensed on 2026-11-22 (FalkorDB/FalkorDB#3946, commit 898c0b5a) from SSPL-1.0 alone to a choice of SSPL-1.0 or AGPL-3.0-only. The LICENSE file on the default branch (main) states the dual licence and points to LICENSE-SSPL and LICENSE-AGPL; the docs' design page says the same. The dual licence covers 6.2.0 onwards; the SSPL-only LICENSE.txt cited earlier stays on the master branch, which carries the 4.22.x maintenance releases."
+notes = "FalkorDB relicensed on 2026-11-22 (FalkorDB/FalkorDB#3946, commit 898c0b5a) from SSPL-1.0 alone to a choice of SSPL-1.0 or AGPL-3.0-only. The LICENSE file on the default branch (main) states the dual licence and points to LICENSE-SSPL and LICENSE-AGPL; the docs' design page says the same. The dual licence covers the Rust engine (6.2.0 onwards); the SSPL-only LICENSE.txt cited earlier stays on the master branch, which carries the 4.22.x C maintenance releases."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/FalkorDB/FalkorDB/main/LICENSE"
@@ -79,25 +79,32 @@ notes = "Refined from year-only '2018'. FalkorDB is a 2023 fork/rebrand of Redis
 
 [[claims]]
 field = "implementation_language"
-value = "C"
+value = "Rust"
 confidence = "high"
-method = "vendor-docs"
-checked = "2026-08-02"
-notes = "Matches current value, true of both the original RedisGraph codebase and its FalkorDB successor."
+method = "repo"
+checked = "2026-12-07"
+notes = "Changed from C. On 2026-08-02 (FalkorDB/FalkorDB#2279) the default branch, main, was replaced wholesale with a Rust rewrite of the engine, and every 6.x release (6.0.1 onwards, current 6.2.1) is cut from it. The C engine, inherited from RedisGraph, continues only as the 4.22.x maintenance line on the master branch. On main the engine is a Cargo workspace (crate falkordb-rs, built as a cdylib Redis module) with about 240 Rust source files; the only C files are vendored GraphBLAS JIT kernels under build/graphblas and one benchmark tool. GraphBLAS, LAGraph and RediSearch are C libraries linked as git submodules, as they were for the C engine, so the Rust code is the engine rather than a wrapper around the old C core."
 
   [[claims.sources]]
-  url = "https://redis.io/blog/release-redisgraph-v1-0-preview/"
-  title = "On the release of RedisGraph v1.0 Preview | Redis"
-  quote = "It is implemented purely in C, and has been tested on Linux and OS X distros."
+  url = "https://raw.githubusercontent.com/FalkorDB/FalkorDB/main/README.md"
+  title = "FalkorDB README"
+  quote = "This repository is the Rust implementation of FalkorDB. It builds the `falkordb` Redis"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
 
   [[claims.sources]]
-  url = "https://docs.falkordb.com/design/"
-  title = "The FalkorDB Design | FalkorDB Docs"
-  quote = "Bringing new graph capabilities to Redis through a native C implementation with an emphasis on performance, FalkorDB is now available as an open source project."
+  url = "https://api.github.com/repos/FalkorDB/FalkorDB/commits/1665fbd9"
+  title = "Migrate the default development branch to the Rust engine (#2279)"
+  quote = "the Rust engine releases 6.0 and later from version branches cut"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-08"
+
+  [[claims.sources]]
+  url = "https://raw.githubusercontent.com/FalkorDB/FalkorDB/main/Cargo.toml"
+  title = "Cargo.toml"
+  quote = "name = \"falkordb-rs\""
+  verified = "matched"
+  checked = "2026-12-08"
 
 [[claims]]
 field = "embeddable"

@@ -1686,7 +1686,7 @@
             "category": "Established",
             "status": "active",
             "license": "SSPL-1.0 OR AGPL-3.0-only",
-            "implementationLanguage": "C",
+            "implementationLanguage": "Rust",
             "queryLanguages": "openCypher",
             "embeddable": false
           },
@@ -2238,7 +2238,7 @@
           {
             "source": "db:4store",
             "target": "db:sparkledb",
-            "similarity": 0.8137
+            "similarity": 0.8141
           },
           {
             "source": "db:4store",
@@ -2328,22 +2328,22 @@
           {
             "source": "db:alibaba-gdb",
             "target": "db:graphscope",
-            "similarity": 0.6519
+            "similarity": 0.6523
           },
           {
             "source": "db:aerospike",
             "target": "db:alibaba-gdb",
-            "similarity": 0.6367
+            "similarity": 0.6371
           },
           {
             "source": "db:alibaba-gdb",
             "target": "db:memgraph",
-            "similarity": 0.6189
+            "similarity": 0.6192
           },
           {
             "source": "db:alibaba-gdb",
             "target": "db:galactus-db",
-            "similarity": 0.6189
+            "similarity": 0.6192
           },
           {
             "source": "db:allegrograph",
@@ -2373,7 +2373,7 @@
           {
             "source": "db:altair-graph-lakehouse",
             "target": "db:sparkledb",
-            "similarity": 0.6725
+            "similarity": 0.6728
           },
           {
             "source": "db:altair-graph-lakehouse",
@@ -2403,7 +2403,7 @@
           {
             "source": "db:apache-giraph",
             "target": "db:puppygraph",
-            "similarity": 0.5602
+            "similarity": 0.5605
           },
           {
             "source": "db:aerospike",
@@ -2517,6 +2517,11 @@
           },
           {
             "source": "db:astraeadb",
+            "target": "db:redisgraph-falkordb",
+            "similarity": 0.7213
+          },
+          {
+            "source": "db:astraeadb",
             "target": "db:hydradb",
             "similarity": 0.7213
           },
@@ -2531,29 +2536,24 @@
             "similarity": 0.7008
           },
           {
-            "source": "db:astraeadb",
-            "target": "db:rushdb",
-            "similarity": 0.6856
-          },
-          {
             "source": "db:aterdb",
             "target": "db:galactus-db",
-            "similarity": 0.6854
+            "similarity": 0.6858
           },
           {
             "source": "db:aterdb",
             "target": "db:rushdb",
-            "similarity": 0.6623
+            "similarity": 0.6627
           },
           {
             "source": "db:aterdb",
             "target": "db:stellardb",
-            "similarity": 0.615
+            "similarity": 0.6154
           },
           {
             "source": "db:aterdb",
             "target": "db:teradata-aster",
-            "similarity": 0.5851
+            "similarity": 0.5854
           },
           {
             "source": "db:atomic-server",
@@ -2873,7 +2873,7 @@
           {
             "source": "db:cray-graph-engine",
             "target": "db:sparkledb",
-            "similarity": 0.698
+            "similarity": 0.6984
           },
           {
             "source": "db:cray-graph-engine",
@@ -2948,7 +2948,7 @@
           {
             "source": "db:dozerdb",
             "target": "db:galaxybase",
-            "similarity": 0.615
+            "similarity": 0.6154
           },
           {
             "source": "db:duck-rdf",
@@ -2983,7 +2983,7 @@
           {
             "source": "db:duckgql",
             "target": "db:gqldb",
-            "similarity": 0.5602
+            "similarity": 0.5605
           },
           {
             "source": "db:duckgql",
@@ -3028,22 +3028,22 @@
           {
             "source": "db:fabric-graph",
             "target": "db:ultipa",
-            "similarity": 0.7523
+            "similarity": 0.7526
           },
           {
             "source": "db:fabric-graph",
             "target": "db:stromadb",
-            "similarity": 0.698
+            "similarity": 0.6984
           },
           {
             "source": "db:fabric-graph",
             "target": "db:tigergraph",
-            "similarity": 0.698
+            "similarity": 0.6984
           },
           {
             "source": "db:fabric-graph",
             "target": "db:huawei-ges",
-            "similarity": 0.698
+            "similarity": 0.6984
           },
           {
             "source": "db:falkordblite",
@@ -3093,7 +3093,7 @@
           {
             "source": "db:flockdb",
             "target": "db:stellardb",
-            "similarity": 0.5313
+            "similarity": 0.5317
           },
           {
             "source": "db:bytegraph",
@@ -3168,7 +3168,7 @@
           {
             "source": "db:gaffer",
             "target": "db:prometheux",
-            "similarity": 0.5313
+            "similarity": 0.5317
           },
           {
             "source": "db:gaffer",
@@ -3192,28 +3192,33 @@
           },
           {
             "source": "db:galactus-db",
+            "target": "db:redisgraph-falkordb",
+            "similarity": 0.7767
+          },
+          {
+            "source": "db:galactus-db",
             "target": "db:memgraph",
             "similarity": 0.7254
           },
           {
             "source": "db:galaxybase",
             "target": "db:hydradb",
-            "similarity": 0.7817
+            "similarity": 0.7821
           },
           {
             "source": "db:galaxybase",
             "target": "db:ongdb",
-            "similarity": 0.7817
+            "similarity": 0.7821
           },
           {
             "source": "db:galaxybase",
             "target": "db:memgraph",
-            "similarity": 0.736
+            "similarity": 0.7364
           },
           {
             "source": "db:galaxybase",
             "target": "db:redisgraph-falkordb",
-            "similarity": 0.6856
+            "similarity": 0.686
           },
           {
             "source": "db:gfql",
@@ -3258,22 +3263,22 @@
           {
             "source": "db:gqldb",
             "target": "db:traverse",
-            "similarity": 0.7075
+            "similarity": 0.7078
           },
           {
             "source": "db:gqldb",
             "target": "db:neo4j",
-            "similarity": 0.6675
+            "similarity": 0.6679
           },
           {
             "source": "db:gqldb",
             "target": "db:tugraph",
-            "similarity": 0.6599
+            "similarity": 0.6603
           },
           {
             "source": "db:gqldb",
             "target": "db:spanner-graph",
-            "similarity": 0.5983
+            "similarity": 0.5987
           },
           {
             "source": "db:grafeo",
@@ -3313,22 +3318,22 @@
           {
             "source": "db:graphbase",
             "target": "db:ultipa",
-            "similarity": 0.615
+            "similarity": 0.6154
           },
           {
             "source": "db:graphbase",
             "target": "db:tigergraph",
-            "similarity": 0.615
+            "similarity": 0.6154
           },
           {
             "source": "db:graphbase",
             "target": "db:stromadb",
-            "similarity": 0.615
+            "similarity": 0.6154
           },
           {
             "source": "db:fabric-graph",
             "target": "db:graphbase",
-            "similarity": 0.615
+            "similarity": 0.6154
           },
           {
             "source": "db:graphflow",
@@ -3348,7 +3353,7 @@
           {
             "source": "db:galaxybase",
             "target": "db:graphflow",
-            "similarity": 0.6438
+            "similarity": 0.6442
           },
           {
             "source": "db:graphlite",
@@ -3423,7 +3428,7 @@
           {
             "source": "db:gstore",
             "target": "db:sparkledb",
-            "similarity": 0.698
+            "similarity": 0.6984
           },
           {
             "source": "db:apache-rya",
@@ -3512,13 +3517,13 @@
           },
           {
             "source": "db:hydradb",
-            "target": "db:memgraph",
-            "similarity": 0.7877
+            "target": "db:redisgraph-falkordb",
+            "similarity": 0.9039
           },
           {
             "source": "db:hydradb",
-            "target": "db:rushdb",
-            "similarity": 0.775
+            "target": "db:memgraph",
+            "similarity": 0.7877
           },
           {
             "source": "db:bangdb",
@@ -3808,7 +3813,7 @@
           {
             "source": "db:nebulagraph",
             "target": "db:stellardb",
-            "similarity": 0.698
+            "similarity": 0.6984
           },
           {
             "source": "db:nebulagraph",
@@ -4098,32 +4103,32 @@
           {
             "source": "db:prometheux",
             "target": "db:vadalog",
-            "similarity": 0.6438
+            "similarity": 0.6442
           },
           {
             "source": "db:prometheux",
             "target": "db:relationalai",
-            "similarity": 0.5313
+            "similarity": 0.5317
           },
           {
             "source": "db:brahmand",
             "target": "db:prometheux",
-            "similarity": 0.4484
+            "similarity": 0.4487
           },
           {
             "source": "db:graphscope",
             "target": "db:puppygraph",
-            "similarity": 0.6477
+            "similarity": 0.6481
           },
           {
             "source": "db:apache-hugegraph",
             "target": "db:puppygraph",
-            "similarity": 0.5947
+            "similarity": 0.595
           },
           {
             "source": "db:aerospike",
             "target": "db:puppygraph",
-            "similarity": 0.5797
+            "similarity": 0.58
           },
           {
             "source": "db:grust",
@@ -4183,22 +4188,22 @@
           {
             "source": "db:gstore",
             "target": "db:quipudb",
-            "similarity": 0.6438
+            "similarity": 0.6442
           },
           {
             "source": "db:apache-jena-fuseki",
             "target": "db:quipudb",
-            "similarity": 0.6438
+            "similarity": 0.6442
           },
           {
             "source": "db:qlever",
             "target": "db:quipudb",
-            "similarity": 0.6438
+            "similarity": 0.6442
           },
           {
             "source": "db:eclipse-rdf4j",
             "target": "db:quipudb",
-            "similarity": 0.6438
+            "similarity": 0.6442
           },
           {
             "source": "db:raphtory",
@@ -4213,7 +4218,7 @@
           {
             "source": "db:graphbase",
             "target": "db:raphtory",
-            "similarity": 0.615
+            "similarity": 0.6154
           },
           {
             "source": "db:rdf-trine",
@@ -4258,22 +4263,12 @@
           {
             "source": "db:fabric-graph",
             "target": "db:recallgraph",
-            "similarity": 0.5313
-          },
-          {
-            "source": "db:hydradb",
-            "target": "db:redisgraph-falkordb",
-            "similarity": 0.7372
-          },
-          {
-            "source": "db:memgraph",
-            "target": "db:redisgraph-falkordb",
-            "similarity": 0.7179
+            "similarity": 0.5317
           },
           {
             "source": "db:redisgraph-falkordb",
-            "target": "db:rocketgraph",
-            "similarity": 0.6667
+            "target": "db:rushdb",
+            "similarity": 0.7411
           },
           {
             "source": "db:halyard",
@@ -4283,7 +4278,7 @@
           {
             "source": "db:redstore",
             "target": "db:sparkledb",
-            "similarity": 0.8137
+            "similarity": 0.8141
           },
           {
             "source": "db:loradb",
@@ -4298,7 +4293,7 @@
           {
             "source": "db:fabric-graph",
             "target": "db:relationalai",
-            "similarity": 0.5313
+            "similarity": 0.5317
           },
           {
             "source": "db:bytegraph",
@@ -4309,6 +4304,11 @@
             "source": "db:rocketgraph",
             "target": "db:spanner-graph",
             "similarity": 0.7941
+          },
+          {
+            "source": "db:hydradb",
+            "target": "db:rushdb",
+            "similarity": 0.775
           },
           {
             "source": "db:rushdb",
@@ -4348,12 +4348,12 @@
           {
             "source": "db:graphbase",
             "target": "db:sones-graphdb",
-            "similarity": 0.615
+            "similarity": 0.6154
           },
           {
             "source": "db:gqldb",
             "target": "db:sones-graphdb",
-            "similarity": 0.5706
+            "similarity": 0.571
           },
           {
             "source": "db:spanner-graph",
@@ -4363,12 +4363,12 @@
           {
             "source": "db:halyard",
             "target": "db:sparkledb",
-            "similarity": 0.8137
+            "similarity": 0.8141
           },
           {
             "source": "db:sparkledb",
             "target": "db:strabon",
-            "similarity": 0.7204
+            "similarity": 0.7208
           },
           {
             "source": "db:sparksee",
@@ -4388,22 +4388,22 @@
           {
             "source": "db:sql-server-graph",
             "target": "db:teradata-aster",
-            "similarity": 0.7268
+            "similarity": 0.7272
           },
           {
             "source": "db:galactus-db",
             "target": "db:sql-server-graph",
-            "similarity": 0.668
+            "similarity": 0.6684
           },
           {
             "source": "db:sql-server-graph",
             "target": "db:stellardb",
-            "similarity": 0.668
+            "similarity": 0.6684
           },
           {
             "source": "db:rushdb",
             "target": "db:sql-server-graph",
-            "similarity": 0.6056
+            "similarity": 0.606
           },
           {
             "source": "db:stardog",
@@ -4413,12 +4413,12 @@
           {
             "source": "db:galactus-db",
             "target": "db:stellardb",
-            "similarity": 0.698
+            "similarity": 0.6984
           },
           {
             "source": "db:stellardb",
             "target": "db:teradata-aster",
-            "similarity": 0.668
+            "similarity": 0.6684
           },
           {
             "source": "db:halyard",
@@ -4453,12 +4453,12 @@
           {
             "source": "db:galactus-db",
             "target": "db:teradata-aster",
-            "similarity": 0.668
+            "similarity": 0.6684
           },
           {
             "source": "db:rushdb",
             "target": "db:teradata-aster",
-            "similarity": 0.6056
+            "similarity": 0.606
           },
           {
             "source": "db:arangodb",
@@ -4538,17 +4538,17 @@
           {
             "source": "db:gaffer",
             "target": "db:vadalog",
-            "similarity": 0.4772
+            "similarity": 0.4775
           },
           {
             "source": "db:relationalai",
             "target": "db:vadalog",
-            "similarity": 0.3105
+            "similarity": 0.3109
           },
           {
             "source": "db:ontop",
             "target": "db:vadalog",
-            "similarity": 0.3105
+            "similarity": 0.3109
           },
           {
             "source": "db:sones-graphdb",
@@ -4628,7 +4628,7 @@
           {
             "source": "db:gqldb",
             "target": "db:ultipa",
-            "similarity": 0.4582
+            "similarity": 0.4585
           },
           {
             "source": "db:eclipse-rdf4j",

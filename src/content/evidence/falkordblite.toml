@@ -69,7 +69,7 @@ value = "Python"
 confidence = "high"
 method = "repo"
 checked = "2026-08-02"
-notes = "Confirms current value for the distributed package itself: the falkordblite repo's own authored code is nearly all Python (per GitHub's language breakdown), since it is a Python embedding harness. The actual graph query engine it bundles (FalkorDB) is written in C."
+notes = "Confirms current value for the distributed package itself: the falkordblite repo's own authored code is nearly all Python (per GitHub's language breakdown), since it is a Python embedding harness. The graph engine it bundles is FalkorDB v6.2.1 (pinned in versions.cfg), which is written in Rust."
 
   [[claims.sources]]
   url = "https://github.com/FalkorDB/falkordblite"
