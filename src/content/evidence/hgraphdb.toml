@@ -69,7 +69,7 @@ value = false
 confidence = "medium"
 method = "repo"
 checked = "2026-11-03"
-notes = "HGraphDB is a client-side TinkerPop layer that requires a running HBase cluster for storage, so a separate server is always required."
+notes = "HGraphDB is a client-side TinkerPop layer that requires a running HBase cluster for storage. A separate server is always required."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/rayokota/hgraphdb/master/README.md"

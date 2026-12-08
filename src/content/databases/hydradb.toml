@@ -1,7 +1,7 @@
 name = "HydraDB"
 vendor = "HydraDB"
 slug = "hydradb"
-description = "An object-store-native distributed graph database written in Rust, built on SlateDB with S3-compatible storage as the durable source of truth. Queries a subset of openCypher over Bolt, so Neo4j drivers connect unmodified, or over an HTTPS API, with query nodes and indexers scaling independently of storage."
+description = "An object-store-native distributed graph database written in Rust, built on SlateDB with S3-compatible storage as the durable source of truth. Queries a subset of openCypher over Bolt or an HTTPS API. Neo4j drivers connect unmodified over Bolt. Query nodes and indexers scale independently of storage."
 url = "https://hydradb.com"
 github_url = "https://github.com/hydra-db/hydradb"
 license = "AGPL-3.0"

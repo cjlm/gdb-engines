@@ -10,7 +10,7 @@ value = "2013"
 confidence = "medium"
 method = "web"
 checked = "2026-11-03"
-notes = "No first-party launch announcement survives. A September 2013 database survey already lists GraphBase as a distributed, priced FactNexus graph database, so the catalogue uses 2013 as the earliest defensible public-availability year rather than claiming a more precise launch date."
+notes = "No first-party launch announcement survives. A September 2013 database survey already lists GraphBase as a distributed, priced FactNexus graph database. The catalogue uses 2013 as the earliest defensible public-availability year and claims no more precise launch date."
 
   [[claims.sources]]
   url = "https://arxiv.org/pdf/1309.2675"

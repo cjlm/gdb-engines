@@ -10,7 +10,7 @@ value = ["Native binary"]
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-08-01"
-notes = "Both the DSE driver's execute_graph() and, in the current DSE 6.9 release, the bundled dse gremlin-console tool itself default to the Cassandra CQL native binary protocol (port 9042) rather than a separate Gremlin Server; the port-8182 TinkerPop Gremlin Server / remote.yaml WebSocket channel pass_A cited belongs to the legacy 'Classic' graph engine superseded by the CQL-native 'Core' engine, so Gremlin (WebSocket) is rejected."
+notes = "Both the DSE driver's execute_graph() and, in the current DSE 6.9 release, the bundled dse gremlin-console tool itself default to the Cassandra CQL native binary protocol (port 9042) and use no separate Gremlin Server; the port-8182 TinkerPop Gremlin Server / remote.yaml WebSocket channel pass_A cited belongs to the legacy 'Classic' graph engine superseded by the CQL-native 'Core' engine. Gremlin (WebSocket) is rejected."
 
   [[claims.sources]]
   url = "https://docs.datastax.com/en/developer/python-dse-driver/2.11/graph/index.html"
@@ -113,7 +113,7 @@ value = "deprecated"
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-03"
-notes = "IBM withdrew DataStax Enterprise 6.x from marketing on 2025-10-31; it remains supported until 2027-12-31, with extended support to 2031. IBM's DataStax product page now lists Astra DB, Hyper-Converged Database and Langflow, not DSE. DSE Graph is still documented for DSE 6.9, so the product is wound down rather than gone."
+notes = "IBM withdrew DataStax Enterprise 6.x from marketing on 2025-10-31; it remains supported until 2027-12-31, with extended support to 2031. IBM's DataStax product page now lists Astra DB, Hyper-Converged Database and Langflow, and leaves out DSE. The product is wound down, and DSE Graph is still documented for DSE 6.9."
 
   [[claims.sources]]
   url = "https://www.ibm.com/support/pages/ibm-datastax-enterprise6x"

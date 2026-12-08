@@ -40,7 +40,7 @@ value = false
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-11-03"
-notes = "Aster (nCluster) was a massively parallel database built from queen, worker and loader node classes, so it always ran as a cluster that clients connected to."
+notes = "Aster (nCluster) was a massively parallel database built from queen, worker and loader node classes and always ran as a cluster that clients connected to."
 
   [[claims.sources]]
   url = "https://www.infoq.com/news/2008/09/aster_mapreduce"

@@ -62,7 +62,7 @@ value = "Common Lisp"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "Franz built AllegroGraph on top of its own Allegro Common Lisp platform (server-side scripts are compiled Lisp); no LICENSE-style primary source states this as plainly, so this rests on Wikipedia's account and Franz's own Lisp-centric documentation. Confirms current value."
+notes = "Franz built AllegroGraph on top of its own Allegro Common Lisp platform (server-side scripts are compiled Lisp); no LICENSE-style primary source states this as plainly. This value rests on Wikipedia's account and Franz's own Lisp-centric documentation. Confirms current value."
 
   [[claims.sources]]
   url = "https://en.wikipedia.org/wiki/AllegroGraph"

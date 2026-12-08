@@ -25,7 +25,7 @@ value = "2026-10"
 confidence = "medium"
 method = "api"
 checked = "2026-10-26"
-notes = "Repository creation date. The first PyPI release, 0.1.0, was uploaded 2026-10-24. The code descends from lance-graph, so the fork is the first public availability of lance-csr itself."
+notes = "Repository creation date. The first PyPI release, 0.1.0, was uploaded 2026-10-24. The code descends from lance-graph. The fork is the first public availability of lance-csr itself."
 
   [[claims.sources]]
   url = "https://api.github.com/repos/hyperdimensionalcomputingai/lance-csr"

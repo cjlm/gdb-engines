@@ -25,7 +25,7 @@ value = "2012"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "Confirms current value under the renaming rule: the project was first publicly announced in February 2012 under its original name 'Meronymy', renamed to SparkleDB in 2013. Archived snapshots as late as May 2015 still describe it as an 'upcoming beta', so it is unclear the product ever reached full public availability beyond this early announcement."
+notes = "Confirms current value under the renaming rule: the project was first publicly announced in February 2012 under its original name 'Meronymy', renamed to SparkleDB in 2013. Archived snapshots as late as May 2015 still describe it as an 'upcoming beta'. Whether the product ever reached full public availability beyond this early announcement is unclear."
 
   [[claims.sources]]
   url = "https://tm.durusau.net/?cat=1109"

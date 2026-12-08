@@ -41,7 +41,7 @@ value = "Proprietary"
 confidence = "medium"
 method = "web"
 checked = "2026-08-02"
-notes = "Commercial product with a restricted free edition; sold under Altair Units licensing. The vendor licence page refuses automated fetches, so this cites an archived product page from its Cambridge Semantics era."
+notes = "Commercial product with a restricted free edition; sold under Altair Units licensing. The vendor licence page refuses automated fetches. This claim cites an archived product page from its Cambridge Semantics era."
 
   [[claims.sources]]
   url = "https://web.archive.org/web/20241111082943/https://cambridgesemantics.com/anzograph/"
@@ -123,7 +123,7 @@ value = "Rapidminer Graph Lakehouse"
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-03"
-notes = "Siemens still names the engine Rapidminer Graph Lakehouse. Rapidminer Graph Studio is the wider knowledge graph platform built on it (the former Anzo platform), now part of Intelligence Center X, so the catalogue keeps the engine's name."
+notes = "Siemens still names the engine Rapidminer Graph Lakehouse. Rapidminer Graph Studio is the wider knowledge graph platform built on it (the former Anzo platform), now part of Intelligence Center X. The catalogue keeps the engine's name."
 
   [[claims.sources]]
   url = "https://www.siemens.com/en-us/products/rapidminer/graph-studio/"

@@ -40,7 +40,7 @@ value = "2013"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "Earliest found public artifact using the 'System G' name is this IC2E 2013 IEEE paper, matching current value 2013. The underlying IBM Research work dates to 2003, and 'IBM System G' was only made an IBM-approved external product name in April 2014 per a 2015 IBM tutorial deck, so the naming history is genuinely ambiguous; kept current value since 2013 is the earliest dated public artifact under this name."
+notes = "Earliest found public artifact using the 'System G' name is this IC2E 2013 IEEE paper, matching current value 2013. The underlying IBM Research work dates to 2003, and 'IBM System G' was only made an IBM-approved external product name in April 2014 per a 2015 IBM tutorial deck. The naming history is ambiguous; kept current value since 2013 is the earliest dated public artifact under this name."
 
   [[claims.sources]]
   url = "https://research.ibm.com/publications/system-g-data-store-big-rich-graph-data-analytics-in-the-cloud"

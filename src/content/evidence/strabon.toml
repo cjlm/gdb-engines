@@ -91,7 +91,7 @@ value = false
 confidence = "medium"
 method = "repo"
 checked = "2026-11-03"
-notes = "Strabon is deployed as a Tomcat web endpoint and stores data in a PostgreSQL/PostGIS server, so it needs separate server processes."
+notes = "Strabon is deployed as a Tomcat web endpoint and stores data in a PostgreSQL/PostGIS server. It needs separate server processes."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/AI-team-UoA/Strabon/master/README.md"

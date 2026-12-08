@@ -84,7 +84,7 @@ value = false
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-03"
-notes = "Apache AGE is an extension to PostgreSQL, a server database, so it does not run in the client process."
+notes = "Apache AGE is an extension to PostgreSQL, a server database. It does not run in the client process."
 
   [[claims.sources]]
   url = "https://age.apache.org/"

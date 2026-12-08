@@ -52,7 +52,7 @@ value = true
 confidence = "high"
 method = "repo"
 checked = "2026-11-03"
-notes = "Duck RDF is a DuckDB community extension loaded with INSTALL/LOAD into a DuckDB session; DuckDB is an in-process engine, so the extension runs in-process too."
+notes = "Duck RDF is a DuckDB community extension loaded with INSTALL/LOAD into a DuckDB session; DuckDB is an in-process engine. The extension runs in-process too."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/nonodename/duck_rdf/main/README.md"

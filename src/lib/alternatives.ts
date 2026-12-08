@@ -278,16 +278,16 @@ interface Overlap {
   implementation: string | undefined;
 }
 
-/** "Speaks Bolt and runs Cypher, so the same drivers and queries work", and shorter variants. */
+/** "Runs Cypher queries through the same Bolt drivers", and shorter variants. */
 function compatibilityReason(
   engine: AlternativeEngine,
   candidate: AlternativeEngine,
   { languages: shared, protocol, implementation }: Overlap,
 ): string {
   if (protocol && shared.length > 0) {
-    return `Speaks ${protocol} and runs ${list(shared)}, so the same drivers and queries work`;
+    return `Runs ${list(shared)} queries through the same ${protocol} drivers`;
   }
-  if (protocol) return `Speaks ${protocol}, so the same client drivers work`;
+  if (protocol) return `Works with the same ${protocol} client drivers`;
   const alike = engine.type === candidate.type && engine.kind === candidate.kind;
   const what = `${article(descriptor(candidate))} with ${list(shared)}`;
   const built = implementation ? `, built in ${implementation}` : '';

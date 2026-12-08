@@ -10,7 +10,7 @@ value = ["HTTP/REST", "gRPC", "JDBC/ODBC"]
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-11-03"
-notes = "GQL is just another BigQuery SQL dialect, so it inherits the platform's general client surface: jobs.query over the REST API, the gRPC-based Storage Read/Write APIs for bulk result transfer and streaming inserts, and Google-documented Simba JDBC/ODBC drivers; no protocol documentation is specific to the Graph feature itself."
+notes = "GQL is just another BigQuery SQL dialect and inherits the platform's general client surface: jobs.query over the REST API, the gRPC-based Storage Read/Write APIs for bulk result transfer and streaming inserts, and Google-documented Simba JDBC/ODBC drivers; no protocol documentation is specific to the Graph feature itself."
 
   [[claims.sources]]
   url = "https://cloud.google.com/bigquery/docs/reference/rest"

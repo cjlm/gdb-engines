@@ -78,7 +78,7 @@ value = "inactive"
 confidence = "high"
 method = "web"
 checked = "2026-08-02"
-notes = "InfiniteGraph’s vendor Objectivity, Inc. ceased operating in late 2023 and objectivity.com no longer serves a valid certificate, so nothing is maintaining the product."
+notes = "InfiniteGraph’s vendor Objectivity, Inc. ceased operating in late 2023 and objectivity.com no longer serves a valid certificate. Nothing is maintaining the product."
 
   [[claims.sources]]
   url = "https://en.wikipedia.org/wiki/Objectivity/DB"
