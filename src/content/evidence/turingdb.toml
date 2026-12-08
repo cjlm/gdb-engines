@@ -83,7 +83,7 @@ value = "2025"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "No tagged GitHub releases predate v1.20 (Feb 2026), and the GitHub repo itself was only made public 2025-08-01, so there is no formal 'first release' artifact. The earliest Internet Archive snapshot with fully rendered marketing content (the site is a client-rendered SPA; earlier 2025 snapshots only captured the page shell) is from 2025-11-09 and already describes TuringDB as a working graph database engine, supporting 2025 as the year it went public."
+notes = "No tagged GitHub releases predate v1.20 (Feb 2026), and the GitHub repo itself was only made public 2025-08-01. No formal 'first release' artifact exists. The earliest Internet Archive snapshot with fully rendered marketing content (the site is a client-rendered SPA; earlier 2025 snapshots only captured the page shell) is from 2025-11-09 and already describes TuringDB as a working graph database engine, supporting 2025 as the year it went public."
 
   [[claims.sources]]
   url = "http://web.archive.org/web/20251109073921/https://www.turingdb.ai/"
@@ -194,7 +194,7 @@ value = 0.25
 confidence = "low"
 method = "api"
 checked = "2026-10-26"
-notes = "Vendor-confirmed by TuringDB (email to GDB-Engines, 2026-10-26). TuringDB did not give a score (it answered 'New entrant (2025), growing'), so this one is the catalogue's own estimate. Repo turing-db/turingdb has about 187 stars and went public in 2025-08, with commits through 2026-10-26. Comparable catalogue entries: nodedb (released 2026-04, about 235 stars) scores 0.0, memgraph (about 4.6k stars) 0.25, arcadedb (about 1.2k stars) 0.0, surrealdb and terminusdb 1.0. A young engine with modest traction and active commercial backing sits above the near-zero entries and well below the high-traction ones, hence 0.25."
+notes = "Vendor-confirmed by TuringDB (email to GDB-Engines, 2026-10-26). TuringDB did not give a score (it answered 'New entrant (2025), growing'). This score is the catalogue's own estimate. Repo turing-db/turingdb has about 187 stars and went public in 2025-08, with commits through 2026-10-26. Comparable catalogue entries: nodedb (released 2026-04, about 235 stars) scores 0.0, memgraph (about 4.6k stars) 0.25, arcadedb (about 1.2k stars) 0.0, surrealdb and terminusdb 1.0. A young engine with modest traction and active commercial backing sits above the near-zero entries and well below the high-traction ones, hence 0.25."
 
 [[claims]]
 field = "features.containerization"
@@ -329,7 +329,7 @@ value = 0
 confidence = "low"
 method = "vendor-docs"
 checked = "2026-10-26"
-notes = "Vendor-confirmed by TuringDB (email to GDB-Engines, 2026-10-26). Vendor note: caching is server-side, so there is no client-side caching. The vendor stated it is not supported; no public page was found that says so."
+notes = "Vendor-confirmed by TuringDB (email to GDB-Engines, 2026-10-26). Vendor note: caching is server-side, with no client-side caching. The vendor stated it is not supported; no public page was found that says so."
 
 [[claims]]
 field = "features.data_versioning_support"
@@ -636,7 +636,7 @@ value = 1
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-10-26"
-notes = "Vendor-confirmed by TuringDB (email to GDB-Engines, 2026-10-26). Vendor note: zero-lock architecture. This is lock-free snapshot execution rather than fine-grained locking, so the match with the feature is the vendor's reading."
+notes = "Vendor-confirmed by TuringDB (email to GDB-Engines, 2026-10-26). Vendor note: zero-lock architecture. This is lock-free snapshot execution, with no fine-grained locking. The match with the feature is the vendor's reading."
 
   [[claims.sources]]
   url = "https://docs.turingdb.ai/concepts/zero_locking"

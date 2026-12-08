@@ -94,7 +94,7 @@ value = "https://web.archive.org/web/20250618121636/https://fauna.com/"
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "fauna.com no longer belongs to the database company: the plain-http site now 301-redirects to faunarobotics.com, an unrelated humanoid-robotics startup recently acquired by Amazon. The FaunaDB service itself was sunset May 30, 2025, so the archived snapshot is the best stable link."
+notes = "fauna.com no longer belongs to the database company: the plain-http site now 301-redirects to faunarobotics.com, an unrelated humanoid-robotics startup recently acquired by Amazon. The FaunaDB service itself was sunset May 30, 2025. The archived snapshot is the best stable link."
 
   [[claims.sources]]
   url = "https://web.archive.org/web/20250618121636/https://fauna.com/"

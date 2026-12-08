@@ -10,7 +10,7 @@ value = ["Bolt", "HTTP/REST"]
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-07-31"
-notes = "Bolt (port 7687, bolt/bolt+routing URIs) is documented and used by the official Python and Java drivers, high confidence. A Cypher-over-REST interface is referenced by a third-party support post citing a 'Galaxybase RESTful API documentation', but the official REST doc page itself could not be located, so that half of the claim is medium confidence only."
+notes = "Bolt (port 7687, bolt/bolt+routing URIs) is documented and used by the official Python and Java drivers, high confidence. A Cypher-over-REST interface is referenced by a third-party support post citing a 'Galaxybase RESTful API documentation', but the official REST doc page itself could not be located. That half of the claim is medium confidence only."
 
   [[claims.sources]]
   url = "https://www.galaxybase.com/public/doc-galaxybase/com/galaxybase/driver/v1/Driver.html"

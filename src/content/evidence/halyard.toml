@@ -40,7 +40,7 @@ value = "2016-11"
 confidence = "high"
 method = "api"
 checked = "2026-08-02"
-notes = "GitHub repo creation date; Halyard had no prior existence before this repo, so it reliably marks first public availability. Confirms current value."
+notes = "GitHub repo creation date; Halyard had no prior existence before this repo. The date reliably marks first public availability. Confirms current value."
 
   [[claims.sources]]
   url = "https://api.github.com/repos/Merck/Halyard"
@@ -84,7 +84,7 @@ value = false
 confidence = "medium"
 method = "repo"
 checked = "2026-11-03"
-notes = "Halyard is an RDF4J store backed by Apache HBase; the docs say it runs on a Hadoop cluster node with an HBase client, so a separate HBase cluster is required."
+notes = "Halyard is an RDF4J store backed by Apache HBase; the docs say it runs on a Hadoop cluster node with an HBase client. A separate HBase cluster is required."
 
   [[claims.sources]]
   url = "https://merck.github.io/Halyard/"

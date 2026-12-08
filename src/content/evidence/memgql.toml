@@ -25,7 +25,7 @@ value = "Proprietary"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "Confirms current value; MemGQL Community is distributed as a free binary without an open-source licence, and the Enterprise edition is under Memgraph's own commercial licence, so neither edition carries an OSI/SPDX licence."
+notes = "Confirms current value; MemGQL Community is distributed as a free binary without an open-source licence, and the Enterprise edition is under Memgraph's own commercial licence. Neither edition has an OSI/SPDX licence."
 
   [[claims.sources]]
   url = "https://memgraph.com/docs/memgraph-zero/memgql/licensing"
@@ -40,7 +40,7 @@ value = "2026-03"
 confidence = "medium"
 method = "repo"
 checked = "2026-08-02"
-notes = "Confirms current value; the changelog's earliest entry is v0.1.0 on March 29th, 2026. Note the memgraph.com/memgraph-zero landing page separately states 'Launched May 2025', which conflicts with the changelog and could not be reconciled from available sources, so the changelog date is preferred as the more concrete, versioned release record."
+notes = "Confirms current value; the changelog's earliest entry is v0.1.0 on March 29th, 2026. Note the memgraph.com/memgraph-zero landing page separately states 'Launched May 2025', which conflicts with the changelog and could not be reconciled from available sources. The changelog date is preferred as the more concrete, versioned release record."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/memgraph/documentation/main/pages/memgraph-zero/memgql/changelog.mdx"

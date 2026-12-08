@@ -62,7 +62,7 @@ value = "MIT"
 confidence = "high"
 method = "repo"
 checked = "2026-11-03"
-notes = "GitHub no longer classifies the licence file (NOASSERTION), so this cites the LICENSE file itself at a fixed commit."
+notes = "GitHub no longer classifies the licence file (NOASSERTION). This claim cites the LICENSE file itself at a fixed commit."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/ontola/atomic-server/46d02239b3c1594613c165713ac022d845c76fba/LICENSE"

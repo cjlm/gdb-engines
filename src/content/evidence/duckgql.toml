@@ -52,7 +52,7 @@ value = true
 confidence = "high"
 method = "repo"
 checked = "2026-11-03"
-notes = "DuckGQL is a DuckDB extension loaded with LOAD duckgql, so it runs inside DuckDB, an in-process engine."
+notes = "DuckGQL is a DuckDB extension loaded with LOAD duckgql. It runs inside DuckDB, an in-process engine."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/rahul-iyer/duckdb-gql/main/README.md"

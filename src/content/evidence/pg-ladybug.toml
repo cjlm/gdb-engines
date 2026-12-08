@@ -10,7 +10,7 @@ value = ["PostgreSQL wire"]
 confidence = "high"
 method = "repo"
 checked = "2026-09-22"
-notes = "Installed with CREATE EXTENSION and called as a SQL set-returning function, so clients use ordinary Postgres connections."
+notes = "Installed with CREATE EXTENSION and called as a SQL set-returning function. Clients use ordinary Postgres connections."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/LadybugDB/pg_ladybug/main/README.md"
@@ -83,7 +83,7 @@ value = false
 confidence = "high"
 method = "repo"
 checked = "2026-11-03"
-notes = "pg_ladybug embeds Ladybug inside a PostgreSQL extension, so it runs in the Postgres server process; per the brief, an extension to a server database is not embeddable."
+notes = "pg_ladybug embeds Ladybug inside a PostgreSQL extension that runs in the Postgres server process; per the brief, an extension to a server database is not embeddable."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/LadybugDB/pg_ladybug/main/README.md"

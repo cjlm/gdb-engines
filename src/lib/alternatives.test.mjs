@@ -188,8 +188,8 @@ test("a shared protocol means shared drivers", () => {
     engine("bolt-only", { queryLanguages: ["GQL"], protocols: ["Bolt"] }),
   ];
   assert.deepEqual(alternatives(engines, "neo4j").map((entry) => entry.reason), [
-    "Speaks Bolt and runs Cypher, so the same drivers and queries work",
-    "Speaks Bolt, so the same client drivers work",
+    "Runs Cypher queries through the same Bolt drivers",
+    "Works with the same Bolt client drivers",
   ]);
 });
 

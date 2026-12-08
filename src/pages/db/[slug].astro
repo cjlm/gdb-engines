@@ -13,8 +13,9 @@ import { loadRankings } from '../../lib/rankings';
 import { loadSponsors, sponsorFor } from '../../lib/sponsors';
 import { buildBoards, getEngineRanks } from '../../lib/ranking-boards';
 import { isOpenSource, licenseSchema } from '../../lib/license-tier';
+import { categoryLabel } from '../../lib/kind-labels';
 import { databaseDates } from '../../lib/content-dates.mjs';
-import { mentionsByEngine } from '../../lib/blog-mentions';
+import { featuresByEngine, mentionsByEngine } from '../../lib/blog-mentions';
 import { listedBlogPosts, formatBlogDate } from '../../lib/blog';
 import { pregeneratedPairs, pregeneratedPairList, buildOverallRankMap, pairSlug, resolveRoundup, MIN_ROUNDUP_MEMBERS } from '../../lib/comparisons';
 import { loadGithubStars, formatGithubStars } from '../../lib/github-stars';
@@ -138,10 +139,19 @@ export async function getStaticPaths() {
   );
 
   const modifiedDates = databaseDates();
-  const mentions = mentionsByEngine(
-    (await listedBlogPosts()).map((post) => ({ id: post.id, body: post.body ?? '', title: post.data.title, date: post.data.date })),
-    databases.map((d) => ({ slug: d.data.slug, name: d.data.name, aliases: d.data.aliases })),
-  );
+  const listedPosts = (await listedBlogPosts()).map((post) => ({
+    id: post.id,
+    body: post.body ?? '',
+    title: post.data.title,
+    date: post.data.date,
+  }));
+  const mentionable = databases.map((d) => ({
+    slug: d.data.slug,
+    name: d.data.name,
+    aliases: d.data.aliases,
+  }));
+  const mentions = mentionsByEngine(listedPosts, mentionable);
+  const features = featuresByEngine(listedPosts, mentionable);
 
   return databases.map((db) => {
     const curated = compareLinks(db.data.slug);
@@ -168,6 +178,7 @@ export async function getStaticPaths() {
         // The entry's last commit, not the build date; omitted when git history is unavailable.
         modified: modifiedDates.get(db.data.slug) ?? null,
         blogMentions: (mentions.get(db.data.slug) ?? []).map(({ id, title, date }) => ({ id, title, date })),
+        featuredIn: (features.get(db.data.slug) ?? []).map(({ id, title }) => ({ id, title })),
       },
     };
   });
@@ -185,6 +196,7 @@ const {
   evidence,
   modified,
   blogMentions,
+  featuredIn,
 } = Astro.props;
 
 // Only quotes confirmed present on the live page are shown as sources. A citation nobody checked
@@ -235,7 +247,7 @@ function formatReleased(value: string): string {
 }
 
 
-const categoryLabel = `Graph ${db.data.kind === 'database' ? 'Database' : db.data.kind === 'extension' ? 'Database Extension' : db.data.kind === 'query-engine' ? 'Query Engine' : db.data.kind === 'library' ? 'Library' : 'Embedded Database'}`;
+const category = categoryLabel(db.data.kind);
 
 const pageJsonLd = JSON.stringify({
   "@context": "https://schema.org",
@@ -249,7 +261,7 @@ const pageJsonLd = JSON.stringify({
       "name": db.data.vendor,
     }
   }),
-  "applicationCategory": categoryLabel,
+  "applicationCategory": category,
   ...(licenseSchema(db.data.license) && { "license": licenseSchema(db.data.license) }),
   ...(isOpenSource(db.data.license) && {
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
@@ -267,7 +279,7 @@ const breadcrumbJsonLd = JSON.stringify({
   ]
 });
 
-const title = `${db.data.name}: ${categoryLabel} | GDB-Engines`;
+const title = `${db.data.name}: ${category} | GDB-Engines`;
 const description = db.data.description;
 const sourceCount = citedClaims.reduce((count, claim) => count + claim.sources.length, 0);
 const latestEvidenceCheck = citedClaims
@@ -314,6 +326,15 @@ function hostname(value: string): string {
       </div>
 
       <p class="description">{db.data.description}</p>
+
+      {featuredIn.length > 0 && (
+        <p class="db-featured">
+          Featured in{' '}
+          {featuredIn.map((post, index) => (
+            <>{index > 0 && ', '}<a href={`/blog/${post.id}/`}>{post.title}</a></>
+          ))}
+        </p>
+      )}
 
       {db.data.url && (
         <div class="db-actions" aria-label="Primary links">

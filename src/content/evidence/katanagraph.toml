@@ -25,7 +25,7 @@ value = "2020-11"
 confidence = "medium"
 method = "api"
 checked = "2026-08-02"
-notes = "Repository first published November 2020, months before the company’s Series A. Only development builds existed at that point, so this is first public availability rather than a stable release."
+notes = "Repository first published November 2020, months before the company’s Series A. Only development builds existed at that point. This date marks first public availability, before any stable release."
 
   [[claims.sources]]
   url = "https://api.github.com/repos/KatanaGraph/katana"

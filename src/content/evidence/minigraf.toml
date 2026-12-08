@@ -25,7 +25,7 @@ value = "2026-04"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "Confirms current value using the crates.io registry: the crate's first published version (0.19.0) was created 2026-04-08, the first point at which the software was independently obtainable. Note: GitHub carries an earlier v0.1.0 tag dated 2026-03-21, but versions before 0.19.0 were never published to crates.io/npm, so it's unclear whether the repo was public that early."
+notes = "Confirms current value using the crates.io registry: the crate's first published version (0.19.0) was created 2026-04-08, the first point at which the software was independently obtainable. Note: GitHub has an earlier v0.1.0 tag dated 2026-03-21, but versions before 0.19.0 were never published to crates.io/npm. Whether the repo was public that early is unclear."
 
   [[claims.sources]]
   url = "https://crates.io/api/v1/crates/minigraf"

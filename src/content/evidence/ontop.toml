@@ -10,7 +10,7 @@ value = ["SPARQL Protocol"]
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-07-31"
-notes = "Ontop only exposes a standard SPARQL 1.1 HTTP endpoint (e.g. /sparql); no separate generic REST management API was found, so HTTP/REST was dropped from the draft."
+notes = "Ontop only exposes a standard SPARQL 1.1 HTTP endpoint (e.g. /sparql); no separate generic REST management API was found. HTTP/REST was dropped from the draft."
 
   [[claims.sources]]
   url = "https://ontop-vkg.org/tutorial/interact/cli.html"

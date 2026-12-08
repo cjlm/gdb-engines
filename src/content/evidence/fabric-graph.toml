@@ -62,7 +62,7 @@ value = false
 confidence = "high"
 method = "vendor-docs"
 checked = "2026-11-03"
-notes = "Graph in Microsoft Fabric is a workload of the Fabric SaaS platform, so it cannot run inside a client process."
+notes = "Graph in Microsoft Fabric is a workload of the Fabric SaaS platform and cannot run inside a client process."
 
   [[claims.sources]]
   url = "https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview"

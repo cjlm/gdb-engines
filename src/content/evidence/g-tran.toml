@@ -10,7 +10,7 @@ value = ["Native binary"]
 confidence = "medium"
 method = "repo"
 checked = "2026-08-01"
-notes = "A separate client executable connects over the network (ZeroMQ-based messaging, optionally RDMA-accelerated per USE_RDMA) to submit Gremlin-like queries to running workers, per the tutorial's client/server session log; this is a genuine but undocumented, non-standard wire format, so Native binary fits better than pass_B's Unknown."
+notes = "A separate client executable connects over the network (ZeroMQ-based messaging, optionally RDMA-accelerated per USE_RDMA) to submit Gremlin-like queries to running workers, per the tutorial's client/server session log; this is a genuine but undocumented, non-standard wire format. Native binary fits better than pass_B's Unknown."
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/yaobaiwei/GTran/master/README.md"
@@ -47,7 +47,7 @@ value = "2019-03"
 confidence = "medium"
 method = "api"
 checked = "2026-08-02"
-notes = "Corrects current '2021' (the year of the arXiv paper) to 2019-03: the GitHub repository was created and pushed publicly in March 2019, two years before the paper describing it was written, so the paper year overstates first public availability. Repo creation date is a floor, not a confirmed announcement, hence medium confidence."
+notes = "Corrects current '2021' (the year of the arXiv paper) to 2019-03: the GitHub repository was created and pushed publicly in March 2019, two years before the paper describing it was written. The paper year overstates first public availability. Repo creation date is a floor, not a confirmed announcement, hence medium confidence."
 
   [[claims.sources]]
   url = "https://api.github.com/repos/yaobaiwei/GTran"

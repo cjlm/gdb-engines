@@ -60,7 +60,7 @@ value = "Proprietary"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "Neptune is a closed-source, fully managed AWS commercial service with no published source code or license file, so it is classified as Proprietary rather than under any open-source SPDX id."
+notes = "Neptune is a closed-source, fully managed AWS commercial service with no published source code or license file. The catalogue classifies it as Proprietary. No open-source SPDX id applies."
 
   [[claims.sources]]
   url = "https://press.aboutamazon.com/2017/11/aws-announces-new-capabilities-for-amazon-aurora-and-amazon-dynamodb-introduces-amazon-neptune-graph-database"
@@ -90,7 +90,7 @@ value = "C++"
 confidence = "medium"
 method = "vendor-docs"
 checked = "2026-08-02"
-notes = "AWS does not directly disclose Neptune's implementation language. Amazon's own paper on Poseidon, the engine behind Neptune Analytics, describes a C++ template-heavy codebase, and Neptune engineering job postings require C++ (or Rust) proficiency for the storage/compute core, so C++ is the best-supported inference for the primary engine language."
+notes = "AWS does not directly disclose Neptune's implementation language. Amazon's own paper on Poseidon, the engine behind Neptune Analytics, describes a C++ template-heavy codebase, and Neptune engineering job postings require C++ (or Rust) proficiency for the storage/compute core. C++ is the best-supported inference for the primary engine language."
 
   [[claims.sources]]
   url = "https://arxiv.org/pdf/2510.11166v1"
