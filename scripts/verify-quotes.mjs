@@ -248,10 +248,14 @@ for (const file of files) {
     // Retry as a browser before calling a quote fabricated — see BROWSER_USER_AGENT.
     if (!page.ok || tooThin(page) || !contains(page.text, quote)) {
       const retry = await loadPage(s.url, BROWSER_USER_AGENT);
-      if (retry.ok && !tooThin(retry)) page = retry;
+      if (retry.ok && (!tooThin(retry) || contains(retry.text, quote))) page = retry;
     }
 
-    const liveUnusable = !page.ok || tooThin(page);
+    // A page carrying the quote has demonstrably rendered, however short it is. MIN_PAGE_TEXT
+    // exists to stop a client-rendered shell being read as a missing quote, and that premise
+    // does not hold once the quote is right there: Weaver's README is a 166-byte stub whose one
+    // sentence is the cited quote, and it was being discarded as unrendered.
+    const liveUnusable = !page.ok || (tooThin(page) && !contains(page.text, quote));
 
     if (liveUnusable) {
       const snapshot = await findSnapshot(s.url);

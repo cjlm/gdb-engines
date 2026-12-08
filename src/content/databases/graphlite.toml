@@ -12,4 +12,6 @@ kind = "embedded"
 embeddable = true
 released = "2025-11"
 category = "Emerging"
+status = "inactive"
+status_note = "No commits since February 2026 and no tagged release was ever published."
 gdotv_support = false
