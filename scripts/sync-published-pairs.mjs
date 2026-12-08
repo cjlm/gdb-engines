@@ -11,27 +11,58 @@
  * shipped. Run after a build:
  *
  *     npm run build && npm run sync-pairs
+ *
+ * Or read what the deployed site actually serves, which needs no build and no rankings
+ * access:
+ *
+ *     npm run sync-pairs -- --from-site
+ *
+ * `--from-site` is the mode the scheduled job uses. A local build without the rankings
+ * repo to hand falls back to no rankings and generates almost no pairs, so syncing from
+ * `dist/` in that state silently records nothing: that is how 131 live pages went
+ * unrecorded through two monthly refreshes. The deployed `/compare-index.json` carries the
+ * set the live site generated, whatever this checkout can reach.
  */
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const DIST = 'dist/compare';
 const MANIFEST = 'src/data/published-pairs.ts';
 const VS = '-vs-';
+const SITE_INDEX = 'https://gdb-engines.com/compare-index.json';
 
-if (!existsSync(DIST)) {
-  console.error(`No ${DIST}. Run \`npm run build\` first.`);
-  process.exit(1);
+const fromSite = process.argv.includes('--from-site');
+
+async function pairsFromSite() {
+  const res = await fetch(SITE_INDEX, { headers: { accept: 'application/json' } });
+  if (!res.ok) {
+    console.error(`${SITE_INDEX} returned HTTP ${res.status}.`);
+    process.exit(1);
+  }
+  const { pregenerated } = await res.json();
+  if (!Array.isArray(pregenerated) || pregenerated.length === 0) {
+    console.error(`${SITE_INDEX} carries no \`pregenerated\` array.`);
+    process.exit(1);
+  }
+  return [...pregenerated].filter((slug) => slug.includes(VS)).sort();
 }
 
-const built = readdirSync(DIST, { withFileTypes: true })
-  .filter((e) => e.isDirectory() && e.name.includes(VS))
-  .map((e) => e.name)
-  .sort();
-
-if (built.length === 0) {
-  console.error(`No pair directories under ${DIST}. Did the build fall back to no rankings?`);
-  process.exit(1);
+function pairsFromDist() {
+  if (!existsSync(DIST)) {
+    console.error(`No ${DIST}. Run \`npm run build\` first, or pass --from-site.`);
+    process.exit(1);
+  }
+  const names = readdirSync(DIST, { withFileTypes: true })
+    .filter((e) => e.isDirectory() && e.name.includes(VS))
+    .map((e) => e.name)
+    .sort();
+  if (names.length === 0) {
+    console.error(`No pair directories under ${DIST}. Did the build fall back to no rankings?`);
+    process.exit(1);
+  }
+  return names;
 }
+
+const built = fromSite ? await pairsFromSite() : pairsFromDist();
 
 const source = readFileSync(MANIFEST, 'utf8');
 const header = source.slice(0, source.indexOf('export const'));
@@ -41,19 +72,20 @@ const added = built.filter((slug) => !existing.has(slug));
 const missing = [...existing].filter((slug) => !built.includes(slug));
 
 if (missing.length > 0) {
-  console.error(`${missing.length} manifest pair(s) were not built. This should be impossible:`);
+  const where = fromSite ? 'are not served by the live site' : 'were not built';
+  console.error(`${missing.length} manifest pair(s) ${where}. This should be impossible:`);
   for (const slug of missing.slice(0, 10)) console.error(`  ${slug}`);
   process.exit(1);
 }
 
 if (added.length === 0) {
-  console.log(`No new pairs. Manifest holds ${existing.size}.`);
+  console.log(`No new pairs. Manifest has ${existing.size}.`);
   process.exit(0);
 }
 
 const all = [...existing, ...added].sort();
 writeFileSync(MANIFEST, `${header}export const PUBLISHED_PAIRS: readonly string[] = [\n${all.map((s) => `  '${s}',`).join('\n')}\n];\n`);
 
-console.log(`Added ${added.length} pair(s); manifest now holds ${all.length}.`);
+console.log(`Added ${added.length} pair(s); manifest now has ${all.length}.`);
 for (const slug of added.slice(0, 20)) console.log(`  + ${slug}`);
 if (added.length > 20) console.log(`  ... and ${added.length - 20} more`);
