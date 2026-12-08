@@ -1,4 +1,4 @@
-import { graphStratify, grid, laneGreedy } from 'd3-dag';
+import { type GraphNode, graphStratify, grid, laneGreedy } from 'd3-dag';
 import { curveBumpX, line } from 'd3-shape';
 import { RELATION_LABELS, RELATION_PHRASES, type Family, type Relation, type Station } from './lineage';
 
@@ -133,7 +133,9 @@ export function layoutFamily(family: Family, options: LayoutOptions = {}): Famil
     .id((s: Station) => s.id)
     .parentIds((s: Station) => s.parents.map((p) => p.id))(family.stations);
   // Bidirectional lanes let branches fan out on both sides of their parent's line.
-  grid().lane(laneGreedy().bidirectional(true)).rank((node) => node.data.when)(dag);
+  grid().lane(laneGreedy().bidirectional(true))
+    // Annotated because Rank defaults to Rank<never>, which makes node.data never.
+    .rank((node: GraphNode<Station>) => node.data.when)(dag);
 
   type DagNode = ReturnType<typeof dag.nodes> extends IterableIterator<infer N> ? N : never;
   const topological = [...dag.nodes()].sort((a, b) => a.y - b.y);
