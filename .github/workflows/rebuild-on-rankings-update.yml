@@ -1,7 +1,10 @@
 name: Rebuild site
 
-# Rebuild monthly when rankings change and daily so cached GitHub star counts stay fresh.
+# Rebuild monthly when rankings change and daily to keep cached GitHub star counts fresh.
 # Both paths call the same Cloudflare Pages deploy hook.
+#
+# The daily run also records any /compare/ pair the live site has started serving, so the
+# append-only manifest keeps up without anyone remembering to run `npm run sync-pairs`.
 
 on:
   repository_dispatch:
@@ -10,9 +13,12 @@ on:
     - cron: '17 7 * * *'
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   rebuild:
     runs-on: ubuntu-latest
+    permissions: {}
     steps:
       - name: Trigger Cloudflare Pages deploy hook
         env:
@@ -24,3 +30,58 @@ jobs:
           fi
           curl -fsS -X POST "$DEPLOY_HOOK_URL"
           echo "Cloudflare Pages deploy triggered."
+
+  record-pairs:
+    # The pre-generated pair set is derived from each month's ranking, so it gains pairs the
+    # manifest only learns about when someone runs sync-pairs by hand. Nobody did after the
+    # November or December refreshes, and 131 live pages went unrecorded. A later ranking
+    # shuffle would have turned them into 404s, which is the incident #90 fixed.
+    #
+    # Reads the deployed /compare-index.json instead of building, so this needs no access to
+    # the private rankings repo. It skips the dispatch event, where the live site has not
+    # rebuilt yet and is still serving the previous set; the daily schedule picks a monthly
+    # change up within a day.
+    #
+    # Lands through a branch and a pull request, the same shape as the rankings repo's
+    # monthly bot, so the change is reviewable in history. The merge is immediate because
+    # nothing here needs a human opinion: the pages are already live, and this only writes
+    # down which ones.
+    if: github.event_name != 'repository_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020  # v7.0.0
+        with:
+          node-version: '22'
+
+      - name: Record the pairs the live site serves
+        # Uses only node builtins and fetch, so there is nothing to install.
+        run: node scripts/sync-published-pairs.mjs --from-site
+
+      - name: Open and merge a pull request when the manifest grew
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- src/data/published-pairs.ts; then
+            echo "Manifest already covers every pair the site serves."
+            exit 0
+          fi
+          added=$(git diff --numstat -- src/data/published-pairs.ts | cut -f1)
+          branch="chore/record-pairs-$(date -u +%Y-%m-%d)"
+          subject="Record ${added} comparison page(s) the live site is serving"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -b "$branch"
+          git add src/data/published-pairs.ts
+          git commit -m "$subject"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --force-with-lease origin "$branch"
+          gh pr create --head "$branch" --title "$subject" \
+            --body 'Opened by the daily rebuild. The pages are already live; this records them in the append-only manifest so a later ranking shuffle cannot drop them.'
+          gh pr merge "$branch" --merge --delete-branch
