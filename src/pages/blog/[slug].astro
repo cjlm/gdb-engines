@@ -162,6 +162,7 @@ const postJsonLd = JSON.stringify({
             ? <a class="blog-post-author" href={authorUrl} rel="author">{post.data.author}</a>
             : <span>{post.data.author}</span>}
           {post.data.draft && <span class="draft-badge">Draft</span>}
+          {post.data.sponsored && <span class="credit-badge">Sponsored</span>}
         </p>
         <div class="blog-dotline" aria-hidden="true"></div>
       </div>
@@ -315,6 +316,14 @@ const postJsonLd = JSON.stringify({
     color: var(--color-brand-accent);
     line-height: 1;
   }
+  /* Not named "sponsor…": ad blockers hide elements with that class name. */
+  .credit-badge {
+    padding: 0.1rem 0.35rem;
+    border: 1px dashed currentColor;
+    border-radius: 0.2rem;
+    color: var(--color-text-secondary);
+    line-height: 1;
+  }
   .blog-dotline {
     height: 3px;
     margin-top: 2.25rem;
@@ -366,6 +375,7 @@ const postJsonLd = JSON.stringify({
   }
   .blog-prose a.db-mention {
     text-decoration-style: dotted;
+    white-space: nowrap;
   }
   .blog-prose .db-mention-logo {
     margin: -0.15em 0.25em 0 0.05em;
