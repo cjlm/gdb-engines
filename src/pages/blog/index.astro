@@ -39,6 +39,7 @@ const pageJsonLd = JSON.stringify({
                 {formatBlogDate(post.data.date)}
               </time>
               {post.data.draft && <span class="draft-badge">Draft</span>}
+              {post.data.sponsored && <span class="credit-badge">Sponsored</span>}
             </p>
             <h2><a href={`/blog/${post.id}/`}>{post.data.title}</a></h2>
             <p class="blog-post-description">{post.data.description}</p>
@@ -115,6 +116,14 @@ const pageJsonLd = JSON.stringify({
     border: 1px solid currentColor;
     border-radius: 0.2rem;
     color: var(--color-brand-accent);
+    line-height: 1;
+  }
+  /* Not named "sponsor…": ad blockers hide elements with that class name. */
+  .credit-badge {
+    padding: 0.1rem 0.35rem;
+    border: 1px dashed currentColor;
+    border-radius: 0.2rem;
+    color: var(--color-text-secondary);
     line-height: 1;
   }
   .blog-post-list h2 {

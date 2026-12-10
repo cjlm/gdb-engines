@@ -6,8 +6,7 @@
  * ordinary words count only as a link, so "traverse the graph" does not list Traverse.
  */
 export const LINK_ONLY_NAMES = new Set([
-  'Gaffer', 'Graph Engine', 'GUN', 'Neptune', 'Parliament', 'Quine', 'TAO', 'Titan', 'Traverse', 'Virtuoso',
-  'Weaver',
+  'Gaffer', 'Graph Engine', 'GUN', 'Parliament', 'Quine', 'TAO', 'Titan', 'Traverse', 'Weaver',
 ]);
 
 /**
