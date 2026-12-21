@@ -13,18 +13,25 @@ checked = "2026-07-31"
 notes = "gRPC surface is Qdrant-compatible (Points.Search/Query) plus an additive NornicSearch gRPC service."
 
   [[claims.sources]]
-  url = "https://github.com/orneryd/NornicDB"
-  title = "orneryd/NornicDB"
-  quote = "It speaks Neo4j's language through Bolt and Cypher, exposes REST, GraphQL, and gRPC interfaces, and can preserve Qdrant-style client workflows where that helps migration."
+  url = "https://raw.githubusercontent.com/orneryd/NornicDB/main/README.md"
+  title = "NornicDB README"
+  quote = "It supports Bolt and HTTP interfaces and can be embedded in Go applications."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
-  url = "https://github.com/orneryd/NornicDB"
-  title = "orneryd/NornicDB"
-  quote = "Qdrant gRPC API Compatible — Works with Qdrant-style gRPC vector workflows"
+  url = "https://raw.githubusercontent.com/orneryd/NornicDB/main/pkg/graphql/README.md"
+  title = "NornicDB GraphQL API"
+  quote = "NornicDB provides a full-featured GraphQL API"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
+
+  [[claims.sources]]
+  url = "https://raw.githubusercontent.com/orneryd/NornicDB/main/docs/user-guides/nornic-search-grpc.md"
+  title = "NornicSearch gRPC guide"
+  quote = "Use existing Qdrant gRPC drivers unchanged, and add NornicDB's `NornicSearch` proto as an extra client"
+  verified = "matched"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
@@ -39,7 +46,7 @@ notes = "SPDX identifier as classified by GitHub from the repository licence fil
   title = "GitHub licence API — orneryd/NornicDB"
   quote = "\"spdx_id\": \"MIT\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -54,7 +61,7 @@ notes = "Confirms current value. The repo's own pre-1.1 changelog gives v1.0.0 a
   title = "changes-before-1.1.x.md — orneryd/NornicDB"
   quote = "`v1.0.0` - First standalone release (December 6, 2024)\n- `v1.0.6` - 2025-12-12"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -65,11 +72,11 @@ checked = "2026-08-02"
 notes = "Confirms current value. Build-from-source instructions use `go build`, and Go is by far the dominant language in the repository's source tree."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/orneryd/NornicDB/main/README.md"
-  title = "README.md — orneryd/NornicDB"
-  quote = "git clone https://github.com/orneryd/NornicDB.git\ncd NornicDB\ngo build -o nornicdb ./cmd/nornicdb"
+  url = "https://raw.githubusercontent.com/orneryd/NornicDB/main/docs/getting-started/installation.md"
+  title = "NornicDB installation guide"
+  quote = "go build -o nornicdb ./cmd/nornicdb"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -84,4 +91,4 @@ notes = "The Go package pkg/nornicdb is documented in source as the API for embe
   title = "NornicDB pkg/nornicdb/db.go"
   quote = "Package nornicdb provides the main API for embedded NornicDB usage."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

@@ -17,21 +17,21 @@ notes = "DQL runs over HTTP on 8080 and gRPC on 9080 (same payload, two transpor
   title = "Endpoints | Dgraph Documentation"
   quote = "You can interact with Dgraph using HTTP on port 8080 (plus optional port offset) or gRPC on port 9080"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://docs.dgraph.io/graphql/graphql-clients/endpoint/"
   title = "/graphql endpoint | Dgraph Documentation"
   quote = "Dgraph serves the corresponding spec-compliant GraphQL API at the HTTP endpoint /graphql"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://docs.dgraph.io/graphql/graphql-clients/endpoint/"
   title = "/graphql endpoint | Dgraph Documentation"
   quote = "GraphQL requests can be sent via HTTP POST or HTTP GET requests."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -46,7 +46,7 @@ notes = "Refined from year-only '2015': Dgraph's own historical README documents
   title = "README.md"
   quote = "`MVP launch - Dec 2015 - Branch v0.1`\nThis is a minimum viable product, alpha release of DGraph."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://discuss.dgraph.io/t/releasing-dgraph-1-0-production-ready-graph-database-dgraph-blog/2037"
@@ -69,7 +69,7 @@ notes = "Matches current value; stated directly in the project's own README."
   title = "README.md"
   quote = "Dgraph is written using the Go Programming Language."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
@@ -80,11 +80,11 @@ checked = "2026-08-02"
 notes = "SPDX identifier as classified by GitHub from the repository licence file."
 
   [[claims.sources]]
-  url = "https://api.github.com/repos/hypermodeinc/dgraph/license"
-  title = "GitHub licence API — hypermodeinc/dgraph"
+  url = "https://api.github.com/repos/dgraph-io/dgraph/license"
+  title = "GitHub licence API — dgraph-io/dgraph"
   quote = "\"spdx_id\": \"Apache-2.0\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -95,8 +95,8 @@ checked = "2026-11-03"
 notes = "Dgraph is a distributed, sharded database run as a cluster (or standalone Docker cluster) reached over gRPC/HTTP; no embedded mode is documented."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/hypermodeinc/dgraph/main/README.md"
+  url = "https://raw.githubusercontent.com/dgraph-io/dgraph/main/README.md"
   title = "Dgraph README"
   quote = "Dgraph is a horizontally scalable and distributed GraphQL database with a graph backend."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

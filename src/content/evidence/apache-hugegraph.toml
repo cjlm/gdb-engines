@@ -17,14 +17,14 @@ notes = "HugeGraphServer's shipped gremlin-server.yaml sets channelizer to Tinke
   title = "Server Startup Guide | HugeGraph"
   quote = "The default WsAndHttpChannelizer supports WebSocket and HTTP."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://hugegraph.apache.org/docs/clients/restful-api/gremlin/"
   title = "Gremlin API - Apache HugeGraph"
   quote = "Gremlin REST API: Execute Gremlin graph traversal language scripts via HTTP interface."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://hugegraph.apache.org/docs/quickstart/hugegraph-server/"
@@ -47,7 +47,7 @@ notes = "Baidu Security's own announcement of HugeGraph's open sourcing is dated
   title = "百度安全开源大规模图数据库HugeGraph - 百度安全社区"
   quote = "今天我们很高兴的宣布HugeGraph开源，更好的为网络安全、机器学习等社区服务。"
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -74,11 +74,11 @@ checked = "2026-08-02"
 notes = "SPDX identifier as classified by GitHub from the repository licence file."
 
   [[claims.sources]]
-  url = "https://api.github.com/repos/apache/incubator-hugegraph/license"
-  title = "GitHub licence API — apache/incubator-hugegraph"
+  url = "https://api.github.com/repos/apache/hugegraph/license"
+  title = "GitHub licence API — apache/hugegraph"
   quote = "\"spdx_id\": \"Apache-2.0\""
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "lineage.titan.relation"
@@ -93,7 +93,7 @@ notes = "The proposal is explicit that HugeGraph was written from scratch and is
   title = "HugeGraphProposal - Apache Incubator"
   quote = "Certainly, the project was inspired by Titan/Janus and we are really gratitious for such inspirations."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "lineage.janusgraph.relation"
@@ -108,7 +108,7 @@ notes = "The proposal is explicit that HugeGraph was written from scratch and is
   title = "HugeGraphProposal - Apache Incubator"
   quote = "In the early stage of the project, we referred to the storage structure of Titan/Janus Graph"
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -123,4 +123,4 @@ notes = "HugeGraph is run as the HugeGraph Server service; its API module provid
   title = "HugeGraph Server Quick Start"
   quote = "API provides the HTTP service and delegates client requests to Core."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"

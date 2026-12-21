@@ -16,7 +16,7 @@ checked = "2026-08-26"
   title = "GitHub license API — rahul-iyer/duckdb-gql"
   quote = "\"spdx_id\": \"MIT\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -30,7 +30,7 @@ checked = "2026-08-26"
   title = "DuckGQL v0.1.0-alpha release"
   quote = "\"published_at\": \"2026-07-24T05:47:37Z\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -44,7 +44,7 @@ checked = "2026-11-03"
   title = "GitHub repository API — rahul-iyer/duckdb-gql"
   quote = "\"language\": \"C++\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -57,13 +57,13 @@ notes = "DuckGQL is a DuckDB extension loaded with LOAD duckgql. It runs inside 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/rahul-iyer/duckdb-gql/main/README.md"
   title = "DuckGQL README"
-  quote = "It combines graph pattern queries and mutations with DuckDB's native relational storage and execution engine, plus an explicit CSR layer for graph algorithms."
+  quote = "running inside DuckDB's vectorized ACID engine"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/rahul-iyer/duckdb-gql/main/README.md"
   title = "DuckGQL README"
-  quote = "DuckGQL is available from DuckDB Community Extensions:"
+  quote = "Install the signed extension directly from DuckDB Community Extensions:"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

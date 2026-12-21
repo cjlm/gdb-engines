@@ -12,7 +12,7 @@ embeddable = true
 released = "2007"
 category = "Emerging"
 status = "inactive"
-status_note = "Sporadic maintenance only since 2024"
+status_note = "Sporadic maintenance: a round of bug fixes in October 2026 followed two years without commits."
 gdotv_support = false
 
 [features]

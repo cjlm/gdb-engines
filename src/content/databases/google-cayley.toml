@@ -14,7 +14,7 @@ protocols = ["HTTP/REST"]
 released = "2014-06"
 category = "Emerging"
 status = "inactive"
-status_note = "No significant development activity since 2020."
+status_note = "No commits since July 2024 and no release since v0.7.7 in October 2019."
 gdotv_support = false
 
 [lineage.graphd]

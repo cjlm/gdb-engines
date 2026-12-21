@@ -13,7 +13,7 @@ protocols = ["Native binary"]
 released = "2016-04"
 category = "Established"
 status = "deprecated"
-status_note = "IBM withdrew DSE 6.x from sale in October 2025; support runs to December 2027."
+status_note = "IBM withdrew DSE 6.x from sale in October 2025; support runs to June 2028."
 gdotv_support = true
 
 [lineage.titan]

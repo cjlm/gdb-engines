@@ -15,16 +15,16 @@ notes = "GFQL runs locally in-process against dataframes (pandas/cuDF) with no s
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/graphistry/pygraphistry/master/README.md"
   title = "PyGraphistry: Leverage the power of graphs & GPUs to visualize, analyze, and scale your data"
-  quote = "Use GFQL, the first fully vectorized dataframe-native graph query language with an open-source GPU runtime, to ask relationship questions that are difficult for tabular tools without requiring a database."
+  quote = "Run queries locally through `g.gfql(...)` or remotely through `g.gfql_remote([...])`."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://hub.graphistry.com/docs/GFQL/gfql-api/"
   title = "REST API Documentation: GFQL Endpoint"
   quote = "The GFQL (graph dataframe query language) endpoint is a Graphistry server HTTP endpoint for securely dispatching GFQL queries to run over data already uploaded into your server and getting back the results."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -39,7 +39,7 @@ notes = "PyGraphistry's own CHANGELOG first uses the 'GFQL' name in the v0.32.0 
   title = "CHANGELOG.md"
   quote = "## [0.32.0 - 2023-12-22]\n\n### Added\n\n* GFQL `Chain` AST object\n* GFQL query serialization - `Chain`, `ASTObject`, and `ASTPredict` implement `ASTSerializable`"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -54,7 +54,7 @@ notes = "Confirms current value. GFQL is a Python library shipped as part of the
   title = "GFQL: The Dataframe-Native Graph Query Language"
   quote = "GFQL is a graph query language that runs directly on Python dataframes."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
@@ -69,7 +69,7 @@ notes = "SPDX identifier as classified by GitHub from the repository licence fil
   title = "GitHub licence API — graphistry/pygraphistry"
   quote = "\"spdx_id\": \"BSD-3-Clause\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -84,4 +84,4 @@ notes = "GFQL is part of the PyGraphistry Python library and executes directly o
   title = "GFQL: The Dataframe-Native Graph Query Language"
   quote = "GFQL is a graph query language that runs directly on Python dataframes."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
