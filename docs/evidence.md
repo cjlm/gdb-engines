@@ -129,7 +129,7 @@ fails safe, since only `matched` quotes render.
 ## Link rot is a separate check
 
 `npm run check-links` fetches every `url` and `github_url` in the catalogue and reports what's
-broken or redirecting off-domain. It is report-only and never gates a build — external sites time
+broken or redirecting off-domain. A "not found" page served with a 200 counts as broken. It is report-only and never gates a build — external sites time
 out for reasons that have nothing to do with this repository.
 
 Off-domain redirects are worth reading as more than link maintenance. `altair.com` answering as

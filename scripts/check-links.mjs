@@ -8,6 +8,8 @@
  * changed hands — `altair.com` now answering as `siemens.com` says more about the vendor field
  * than any amount of re-reading the entry would.
  *
+ * Some sites answer a dead link with a 200 and a "not found" page. Those count as broken too.
+ *
  * Report-only, deliberately. External sites time out for reasons that have nothing to do with this
  * repository, so this must never gate a build. Run it, read it, and act on what it finds.
  *
@@ -16,6 +18,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'smol-toml';
+import { soft404Reason } from './lib/soft-404.mjs';
 
 const DB_DIR = 'src/content/databases';
 const CONCURRENCY = 8;
@@ -43,6 +46,8 @@ async function attempt(url) {
       headers: { 'user-agent': USER_AGENT },
     });
     if (!res.ok) return { state: 'error', detail: `HTTP ${res.status}` };
+    const soft404 = soft404Reason(res.url, await res.text());
+    if (soft404) return { state: 'error', detail: soft404 };
     if (bareHost(res.url) !== bareHost(url)) {
       return { state: 'moved', detail: `→ ${new URL(res.url).hostname}` };
     }
