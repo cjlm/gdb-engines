@@ -14,5 +14,5 @@ protocols = ["Native binary", "HTTP/REST"]
 released = "2015-05"
 category = "Enterprise"
 status = "inactive"
-status_note = "Microsoft Research project. Limited recent activity."
+status_note = "Microsoft Research project. Repository archived in October 2026; last commit in December 2023."
 gdotv_support = false

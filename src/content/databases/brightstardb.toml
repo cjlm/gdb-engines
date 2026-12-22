@@ -13,7 +13,7 @@ protocols = ["HTTP/REST", "SPARQL Protocol"]
 released = "2012-02"
 category = "Emerging"
 status = "inactive"
-status_note = "No active development since 2015."
+status_note = "No commits since a dependency update in April 2023; last release was a 2019 alpha."
 gdotv_support = false
 
 [features]

@@ -254,7 +254,7 @@
             "kind": "Database",
             "type": "Other",
             "category": "Enterprise",
-            "status": "inactive"
+            "status": "active"
           },
           {
             "id": "db:chronograph",
@@ -2048,6 +2048,11 @@
           {
             "source": "db:duckgql",
             "target": "language:GQL",
+            "relationship": "supports"
+          },
+          {
+            "source": "db:duckgql",
+            "target": "language:openCypher",
             "relationship": "supports"
           },
           {

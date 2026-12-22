@@ -17,14 +17,14 @@ notes = "DozerDB is Neo4j Community compiled from source with the plugin dropped
   title = "DozerDB - Free, Open Graph Database. Enterprise Features for Neo4j Community Edition"
   quote = "The packaged distribution is Neo4j Community compiled from source with the DozerDB plugin already in lib/ and the classpath configured, with nothing extra to wire up."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://dozerdb.org/"
   title = "DozerDB - Free, Open Graph Database. Enterprise Features for Neo4j Community Edition"
   quote = "Open http://localhost:7474 and log in with neo4j/neo4j, and you'll be prompted to set a new password."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
@@ -35,11 +35,11 @@ checked = "2026-08-02"
 notes = "SPDX identifier as classified by GitHub from the repository licence file."
 
   [[claims.sources]]
-  url = "https://api.github.com/repos/DozerDB/dozerdb-plugin/license"
-  title = "GitHub licence API — DozerDB/dozerdb-plugin"
+  url = "https://api.github.com/repos/DozerDB/dozerdb/license"
+  title = "GitHub licence API — DozerDB/dozerdb"
   quote = "\"spdx_id\": \"GPL-3.0\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -50,11 +50,11 @@ checked = "2026-08-02"
 notes = "No tagged releases are published through the GitHub API, and the project has no known release date. This date rests on the repository appearing publicly in July 2023, a floor for first availability."
 
   [[claims.sources]]
-  url = "https://api.github.com/repos/DozerDB/dozerdb-plugin"
-  title = "GitHub repository API — DozerDB/dozerdb-plugin"
+  url = "https://api.github.com/repos/DozerDB/dozerdb"
+  title = "GitHub repository API — DozerDB/dozerdb"
   quote = "\"created_at\":\"2023-07-29T01:06:42Z\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -65,11 +65,11 @@ checked = "2026-11-03"
 notes = "It is a Neo4j plugin built as a Java uber-jar; matches current value."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/DozerDB/dozerdb-plugin/5a64eac185947211557243c0bbad8001b69ef360/pom.xml"
+  url = "https://raw.githubusercontent.com/DozerDB/dozerdb/5a64eac185947211557243c0bbad8001b69ef360/pom.xml"
   title = "dozerdb-plugin pom.xml"
   quote = "<java.version>21</java.version>"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "lineage.neo4j.relation"
@@ -84,7 +84,7 @@ notes = "A plugin distributed with Neo4j Community Edition rather than a fork of
   title = "DozerDB"
   quote = "DozerDB is a free, GPL-licensed plugin that extends Neo4j® Community Edition with production-grade capabilities for demanding deployments."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -95,8 +95,8 @@ checked = "2026-11-03"
 notes = "DozerDB is a plugin dropped into a Neo4j Community server (or shipped as a standalone server distribution); no embedded/in-process usage is documented."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/DozerDB/dozerdb-plugin/main/README.md"
+  url = "https://raw.githubusercontent.com/DozerDB/dozerdb/main/README.md"
   title = "DozerDB plugin README"
   quote = "Unpack the archive and run `bin/neo4j console`."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

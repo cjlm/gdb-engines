@@ -17,21 +17,21 @@ notes = "RushDB 3.x serves its JSON API and Cypher over HTTP, Cypher over Bolt f
   title = "@rushdb/javascript-sdk v1.19.1"
   quote = "Default URL is \"https://api.rushdb.com/api/v1\". See SDK Configuration for more options."
   verified = "unreachable"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/rush-db/rushdb/0d12fcdcc5b315056f93cf086dfa8817a075aca7/README.md"
   title = "rush-db/rushdb README"
   quote = "**Cypher** over HTTP, or over Bolt with the Neo4j drivers"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/rush-db/rushdb/0d12fcdcc5b315056f93cf086dfa8817a075aca7/README.md"
   title = "rush-db/rushdb README"
   quote = "**SQL** over the PostgreSQL wire protocol, with `psql` or any PostgreSQL\ndriver."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
@@ -46,7 +46,7 @@ notes = "RushDB 3.x relicensed the project under Apache-2.0; the Elastic License
   title = "Readme"
   quote = "One Rust\nbinary, one data directory, Apache-2.0."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -61,7 +61,7 @@ notes = "Confirms current value. No public announcement predating the repo was f
   title = "rushdb"
   quote = "\"created_at\": \"2024-12-15T09:12:00Z\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -76,7 +76,7 @@ notes = "RushDB 3.x, the current version on main, is a Rust rewrite; 2.x was the
   title = "GitHub repository API — rush-db/rushdb"
   quote = "\"language\": \"Rust\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -89,6 +89,6 @@ notes = "RushDB 3.x is a Rust server binary that clients and SDKs reach over HTT
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/rush-db/rushdb/main/README.md"
   title = "RushDB README"
-  quote = "`rushdb serve` runs the server; `rushdb up` runs a local node."
+  quote = "`rushdb up` serves `http://127.0.0.1:3000` with its data in `./.rushdb`"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

@@ -13,18 +13,18 @@ checked = "2026-08-01"
 notes = "Source confirms two distinct interfaces on the Joseki/Jetty server: ActionRouter implements Joseki's SPARQL query/update processor (SPARQL Protocol), while a separate BulkServlet, described in the same source file as RESTful, handles insert/export/flush over plain HTTP — so pass_A's addition of HTTP/REST is correct and pass_B's SPARQL-only answer misses the bulk-load interface."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/raytheonbbn/parliament/main/jena/JosekiExtensions/src/com/bbn/parliament/jena/joseki/bridge/ActionRouter.java"
+  url = "https://raw.githubusercontent.com/raytheonbbn/parliament/main/jena/JosekiExtensions/src/main/java/com/bbn/parliament/jena/joseki/bridge/ActionRouter.java"
   title = "ActionRouter.java — raytheonbbn/parliament"
   quote = "Joseki comes packaged with its \"SPARQL\" processor to handle SPARQL queries"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/raytheonbbn/parliament/main/jena/JosekiExtensions/src/com/bbn/parliament/jena/joseki/bridge/ActionRouter.java"
+  url = "https://raw.githubusercontent.com/raytheonbbn/parliament/main/jena/JosekiExtensions/src/main/java/com/bbn/parliament/jena/joseki/bridge/ActionRouter.java"
   title = "ActionRouter.java — raytheonbbn/parliament"
   quote = "BulkServlet by contrast is RESTful.\n *\n * Bulk operations are handled by the BulkServlet, and include insert, export,\n * and flush.  Delete, and Clear should be handled via SPARQL/Update."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
@@ -39,7 +39,7 @@ notes = "SPDX identifier as classified by GitHub from the repository licence fil
   title = "GitHub licence API — raytheonbbn/parliament"
   quote = "\"spdx_id\": \"BSD-3-Clause\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -54,7 +54,7 @@ notes = "Confirms current value."
   title = "raytheonbbn/parliament"
   quote = "BBN released Parliament as an open source project under the BSD license on SemWebCentral in 2009."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -69,7 +69,7 @@ notes = "Corrected from Java. GitHub's raw byte count favors Java (2.2MB vs 740K
   title = "Information Exploitation at BBN"
   quote = "Storage and Rule engine implemented in C++ for performance"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "previous_names"
@@ -83,7 +83,7 @@ checked = "2026-09-23"
   title = "raytheonbbn/parliament"
   quote = "Parliament's initial development was funded by DARPA through the DAML program under the name DAML DB"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -91,11 +91,11 @@ value = true
 confidence = "high"
 method = "repo"
 checked = "2026-11-03"
-notes = "The Parliament user guide lists use as an in-process library (a Jena Model backed by Parliament) besides the server deployment."
+notes = "KbGraphFactory opens a Parliament-backed Jena graph from a local directory inside the calling Java process, besides the server deployment."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/raytheonbbn/parliament/main/doc/UserGuide/DeployingAndUsing.tex"
-  title = "Parliament User Guide - Deploying and Using Parliament"
-  quote = "\\ac{pmnt} can also be used with other servlet engines such as Tomcat and Glassfish (see Section~\\ref{section-parliament-with-jena-and-tomcat}) or as an in-process library (Section~\\ref{section-parliament-in-process})."
+  url = "https://raw.githubusercontent.com/raytheonbbn/parliament/main/jena/KbGraph/src/main/java/com/bbn/parliament/kb_graph/KbGraphFactory.java"
+  title = "KbGraphFactory.java — raytheonbbn/parliament"
+  quote = "Create a Parliament graph with files in the specified backing directory."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

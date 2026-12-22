@@ -25,7 +25,7 @@ notes = "gRPC (port 5700, used by Altair front-end/console apps) and SPARQL 1.1 
   title = "FAQ"
   quote = "Graph Lakehouse supports the standard W3C SPARQL 1.1 Protocol (SPARQL endpoint) and SPARQL 1.1 Graph Store HTTP Protocol (RDF Graph Store endpoint)."
   verified = "unreachable"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://docs.cambridgesemantics.com/graphlakehouse/v3.2/userdoc/settings-ref.htm"
@@ -85,7 +85,7 @@ notes = "Confirms current value. A third-party technical review states the query
   title = "Cambridge Semantics AnzoGraph - Bloor Research"
   quote = "To support its performance, the database uses various constructs. To begin with, all queries are compiled (into C++)."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "vendor"
@@ -100,7 +100,7 @@ notes = "Siemens closed its acquisition of Altair Engineering on March 26, 2025;
   title = "Siemens acquires Altair to create most complete AI-powered portfolio of industrial software"
   quote = "Siemens announced today that it has completed the acquisition of Altair Engineering Inc., a leading provider of software in the industrial simulation and analysis market, for an enterprise value of approximately USD 10 billion."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "url"
@@ -115,7 +115,7 @@ notes = "Altair Graph Lakehouse is now sold as Rapidminer Graph Lakehouse, a cap
   title = "Rapidminer Graph Studio | Siemens"
   quote = "Unleash the full potential of your connected data with Rapidminer Graph Lakehouse. Its in-memory MPP architecture delivers blazing-fast loading, querying and transformation across billions of entities"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "name"
@@ -130,21 +130,14 @@ notes = "Siemens still names the engine Rapidminer Graph Lakehouse. Rapidminer G
   title = "Rapidminer Graph Studio | Siemens"
   quote = "Unleash the full potential of your connected data with Rapidminer Graph Lakehouse."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://www.siemens.com/en-us/products/rapidminer/graph-studio/"
   title = "Rapidminer Graph Studio | Siemens"
-  quote = "The Rapidminer Graph Lakehouse is the high-performance, in-memory MPP (Massively Parallel Processing) query and transformation engine that powers every knowledge graph deployment in Rapidminer Graph Studio."
+  quote = "The Rapidminer Graph Lakehouse is the high-performance, in-memory MPP (Massively Parallel Processing) query and transformation engine"
   verified = "matched"
-  checked = "2026-11-03"
-
-  [[claims.sources]]
-  url = "https://www.siemens.com/en-us/products/rapidminer/graph-studio/"
-  title = "Rapidminer Graph Studio | Siemens"
-  quote = "Rapidminer Graph Studio is now part of Intelligence Center x."
-  verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -159,4 +152,4 @@ notes = "The vendor describes it as a distributed, Kubernetes-deployed MPP engin
   title = "Rapidminer Graph Studio"
   quote = "Kubernetes-native — deploys in your cloud environment (AWS, Azure, GCP) and scales horizontally"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

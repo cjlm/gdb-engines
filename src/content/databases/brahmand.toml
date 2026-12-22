@@ -13,4 +13,5 @@ kind = "query-engine"
 released = "2025-05"
 category = "Emerging"
 status = "inactive"
+status_note = "No commits or releases since v0.0.4 in September 2025. Continued as the ClickGraph fork."
 gdotv_support = false

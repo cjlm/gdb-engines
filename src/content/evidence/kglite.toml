@@ -17,29 +17,29 @@ notes = "Core engine is an embedded Rust/Python library; the kglite-bolt-server 
   title = "kglite documentation"
   quote = "Bolt and MCP protocol servers are standalone Rust binaries that wrap the same engine."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/kkollsga/kglite/373d51e7d2d16047dbfcd75c648aa5ea55c39341/README.md"
   title = "kkollsga/kglite"
   quote = "The shell, Bolt-server, and\nMCP-server binaries are sibling crates wrapping it."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
-value = "MIT"
+value = "MIT OR Apache-2.0"
 confidence = "high"
-method = "api"
-checked = "2026-08-02"
-notes = "SPDX identifier as classified by GitHub from the repository licence file."
+method = "repo"
+checked = "2026-12-21"
+notes = "Dual-licensed since 2026-12-08, previously MIT only. GitHub's licence API reports only Apache-2.0."
 
   [[claims.sources]]
-  url = "https://api.github.com/repos/kkollsga/kglite/license"
-  title = "GitHub licence API — kkollsga/kglite"
-  quote = "\"spdx_id\": \"MIT\""
+  url = "https://raw.githubusercontent.com/kkollsga/kglite/main/README.md"
+  title = "KGLite README"
+  quote = "kglite is dual-licensed under MIT OR Apache-2.0 throughout"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -54,7 +54,7 @@ notes = "Corrects current value 2025-03: PyPI's own package metadata shows the f
   title = "kglite 0.11.0 JSON API - PyPI"
   quote = "\"filename\":\"kglite-0.11.0-cp310-abi3-macosx_10_12_x86_64.whl\",\"has_sig\":false,\"md5_digest\":\"9aae5f6708c544a9cb4d98a82e6a3227\",\"packagetype\":\"bdist_wheel\",\"python_version\":\"cp310\",\"requires_python\":\">=3.10\",\"size\":12355629,\"upload_time\":\"2026-06-17T19:46:20\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -69,7 +69,7 @@ notes = "The published wheel declares a Rust implementation alongside its Python
   title = "PyPI JSON API — kglite"
   quote = "\"Programming Language :: Rust\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -84,4 +84,4 @@ notes = "The README states the engine runs in-process inside Python/Rust with no
   title = "KGLite README"
   quote = "The graph engine runs in-process without an external database service."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

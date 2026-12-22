@@ -17,42 +17,42 @@ notes = "Fluree DB 4.x is a Rust rewrite whose server ships in the fluree/db rep
   title = "Bolt protocol"
   quote = "Fluree speaks the Bolt protocol — Neo4j's binary wire protocol — against its openCypher surface."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://github.com/fluree/db/blob/main/docs/api/bolt.md"
   title = "Bolt protocol"
   quote = "Official Neo4j drivers (Python, JavaScript, Java, Go, .NET) and most Bolt-compatible tooling connect unmodified."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://github.com/fluree/db/blob/main/docs/api/overview.md"
   title = "API Overview"
   quote = "The Fluree HTTP API provides a complete RESTful interface for database operations."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
   [[claims.sources]]
-  url = "https://github.com/fluree/db"
+  url = "https://raw.githubusercontent.com/fluree/db/main/README.md"
   title = "Fluree DB"
-  quote = "Docker — pre-configured HTTP server, ready to accept queries on port 8090."
+  quote = "A pre-configured HTTP server, ready for queries on port 8090."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://github.com/fluree/db/blob/main/docs/api/endpoints.md"
   title = "API Endpoints"
   quote = "The `GET` form is provided for W3C SPARQL Protocol compliance."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://github.com/fluree/db/blob/main/docs/query/graphql.md"
   title = "GraphQL"
   quote = "A GraphQL endpoint on every ledger, with the schema derived from what the ledger already contains."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
@@ -67,7 +67,7 @@ notes = "Corrected from the catalogue's current EPL-2.0: the repository's actual
   title = "LICENSE"
   quote = "SPDX-License-Identifier: BUSL-1.1 Business Source License 1.1 Parameters Licensor: Fluree, PBC"
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -93,11 +93,11 @@ checked = "2026-08-02"
 notes = "The current fluree/db repository's core is Rust; the project's own README documents an embeddable Rust library, confirming the current value."
 
   [[claims.sources]]
-  url = "https://github.com/fluree/db"
+  url = "https://raw.githubusercontent.com/fluree/db/main/README.md"
   title = "fluree/db"
-  quote = "**Rust library** — Embed Fluree directly in your application. No server process needed."
+  quote = "**Rust library.** Embed Fluree in your application. No server process needed."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -110,6 +110,6 @@ notes = "The README documents a Rust library mode that embeds Fluree in the appl
   [[claims.sources]]
   url = "https://raw.githubusercontent.com/fluree/db/main/README.md"
   title = "Fluree README"
-  quote = "Embed Fluree directly in your application. No server process needed."
+  quote = "Embed Fluree in your application. No server process needed."
   verified = "matched"
-  checked = "2026-12-07"
+  checked = "2026-12-21"

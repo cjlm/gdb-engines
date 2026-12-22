@@ -13,18 +13,18 @@ checked = "2026-08-02"
 notes = "Confirms the current dual-license value; the crate manifest declares the SPDX expression directly and separate LICENSE-MIT/LICENSE-APACHE files exist in the repo."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/triblespace/triblespace-rs/main/Cargo.toml"
+  url = "https://raw.githubusercontent.com/erlkonig-ai/triblespace/main/Cargo.toml"
   title = "triblespace-rs/Cargo.toml"
   quote = "license = \"MIT OR Apache-2.0\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/triblespace/triblespace-rs/main/LICENSE-MIT"
+  url = "https://raw.githubusercontent.com/erlkonig-ai/triblespace/main/LICENSE-MIT"
   title = "triblespace-rs/LICENSE-MIT"
   quote = "Permission is hereby granted, free of charge, to any person obtaining a copy"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -35,11 +35,11 @@ checked = "2026-08-02"
 notes = "Confirms the current value; the crate's own manifest describes it as a Rust library and GitHub's byte-count is overwhelmingly Rust."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/triblespace/triblespace-rs/main/Cargo.toml"
+  url = "https://raw.githubusercontent.com/erlkonig-ai/triblespace/main/Cargo.toml"
   title = "triblespace-rs/Cargo.toml"
   quote = "rust-version = \"1.89\"\ndescription = \"The Triblespace: A lightweight knowledge base for rust.\""
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -50,11 +50,11 @@ checked = "2026-08-02"
 notes = "GitHub REST API for the repository's first commit (message \"init\") shows an author date of 2020-09-17, confirming the repo's origin year. Earlier attempt cited a GraphQL-style field ('authoredDate'/'committedDate') that doesn't appear on the REST commit URL cited; this uses the REST API's actual field names/values."
 
   [[claims.sources]]
-  url = "https://api.github.com/repos/triblespace/triblespace-rs/commits/dc953399a866963846b7c0097fe2c20c3b6929e"
+  url = "https://api.github.com/repos/erlkonig-ai/triblespace/commits/dc953399a866963846b7c0097fe2c20c3b6929e"
   title = "GitHub API - triblespace-rs initial commit"
   quote = "\"author\": {\n      \"name\": \"Jan-Paul Bultmann\",\n      \"email\": \"jp@bultmann.eu\",\n      \"date\": \"2020-09-17T18:52:44Z\"\n    }"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -65,8 +65,8 @@ checked = "2026-11-03"
 notes = "The README calls TribleSpace an embedded knowledge graph stored in one append-only file or S3 endpoint, used as a Rust library with no server required."
 
   [[claims.sources]]
-  url = "https://raw.githubusercontent.com/triblespace/triblespace-rs/main/README.md"
+  url = "https://raw.githubusercontent.com/erlkonig-ai/triblespace/main/README.md"
   title = "TribleSpace README"
   quote = "**TribleSpace** is an embedded knowledge graph built from immutable facts, content-addressed blobs, and grow-only collections."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"

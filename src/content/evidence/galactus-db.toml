@@ -17,7 +17,7 @@ notes = "Bolt is the only client protocol. The optional Prometheus endpoint (GET
   title = "Connect with a Galactus DB driver | Galactus DB"
   quote = "Bolt 4.4 and, from 1.1.0, Bolt 5.0 to 5.4. The server picks the newest version the client offers"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "license"
@@ -32,14 +32,14 @@ notes = "Closed source, distributed as a container image. The Community edition 
   title = "Galactus DB Licence Terms | Galactus DB"
   quote = "You must not share, resell or sublicense a key, use it on more instances or cores than it names, remove or work around the licence checks, or decompile the software except where the law gives you that right regardless of these terms."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/operations/licensing"
   title = "Licences and editions | Galactus DB"
   quote = "Community is free for any use, including production and business use."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -54,14 +54,14 @@ notes = "The public image repository was created on 2026-09-15 and its first tag
   title = "Docker Hub API: ianknowles/galactus-db"
   quote = "\"date_registered\":\"2026-09-15T14:16:44.231334Z\""
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://hub.docker.com/v2/repositories/ianknowles/galactus-db/tags/0.1.0-preview.1"
   title = "Docker Hub API: ianknowles/galactus-db tag 0.1.0-preview.1"
   quote = "\"tag_last_pushed\":\"2026-09-15T14:17:33.330575Z\""
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "implementation_language"
@@ -76,7 +76,7 @@ notes = "The server is one statically linked Rust binary."
   title = "A graph database that packs light | Galactus DB"
   quote = "The database ships as a statically linked Rust binary in a scratch container."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -91,7 +91,7 @@ notes = "A standalone server that clients reach over Bolt. No in-process library
   title = "Docker deployment | Galactus DB"
   quote = "Pull the database and Explorer images from Docker Hub. Both run as separate services; you only need Docker with Compose."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.active_development"
@@ -104,9 +104,9 @@ notes = "Vendor self-assessed in PR #144. Release 2.5.0 came out on 2026-11-15 a
   [[claims.sources]]
   url = "https://galactusdb.com/docs/operations/docker"
   title = "Docker deployment | Galactus DB"
-  quote = "This tag tracks the newest release (currently 2.5.0)."
+  quote = "This tag tracks the newest release (currently 2.7.0)."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.commercial_support"
@@ -121,7 +121,7 @@ notes = "Vendor self-assessed in PR #144. The Enterprise edition includes suppor
   title = "Pricing and editions | Galactus DB"
   quote = "Everything in Commercial, plus replicas on other servers and support from the Galactus team."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.live_community"
@@ -144,7 +144,7 @@ notes = "Vendor self-assessed in PR #144. The engine is closed source and licens
   title = "Galactus DB Licence Terms | Galactus DB"
   quote = "You must not share, resell or sublicense a key, use it on more instances or cores than it names, remove or work around the licence checks, or decompile the software"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.pricing"
@@ -159,7 +159,7 @@ notes = "Vendor self-assessed in PR #144. Per-core term prices are published in 
   title = "Licences and editions | Galactus DB"
   quote = "Commercial term totals per core, per instance, for one, two, three or five years"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.trendiness"
@@ -182,7 +182,7 @@ notes = "Vendor self-assessed in PR #144. Images are published on Docker Hub for
   title = "Docker deployment | Galactus DB"
   quote = "The release tags contain both architectures, so Docker selects the matching image for your container host."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.work_as_dedicated_instance"
@@ -197,7 +197,7 @@ notes = "Vendor self-assessed in PR #144. Runs as a standalone server container,
   title = "Docker deployment | Galactus DB"
   quote = "Pull the database and Explorer images from Docker Hub. Both run as separate services"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.work_as_embedded"
@@ -212,7 +212,7 @@ notes = "Vendor self-assessed in PR #144. Runs only as a server reached over Bol
   title = "Galactus DB documentation | Galactus DB"
   quote = "Deploy Galactus DB with container images, connect your applications over Bolt, and query connected data with Cypher."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.testing_in_memory_version"
@@ -227,7 +227,7 @@ notes = "Vendor self-assessed in PR #144. The Volatile storage engine keeps the 
   title = "Storage engines | Galactus DB"
   quote = "Volatile The whole graph and indexes None Disposable tests"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.operating_on_linux"
@@ -242,7 +242,7 @@ notes = "Vendor self-assessed in PR #144. Both server and Explorer images target
   title = "Docker deployment | Galactus DB"
   quote = "Both images target 64-bit Linux containers"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.operating_on_windows"
@@ -257,7 +257,7 @@ notes = "Vendor self-assessed in PR #144. Station, the desktop app, runs the dat
   title = "Galactus DB Station | Galactus DB"
   quote = "Galactus DB Station is a desktop app for Windows, macOS and Linux. It runs Galactus DB on your computer"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.saas_offering"
@@ -272,14 +272,14 @@ notes = "Vendor self-assessed in PR #144. Galactus Cloud is a hosted service, cu
   title = "Galactus Cloud: hosted Galactus DB | Galactus DB"
   quote = "Galactus Cloud is in beta"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/cloud"
   title = "Galactus Cloud: hosted Galactus DB | Galactus DB"
   quote = "A dedicated server for your graphs, ready in minutes."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.automatic_updates"
@@ -294,7 +294,7 @@ notes = "Vendor self-assessed in PR #144. On Galactus Cloud the vendor installs 
   title = "Galactus Cloud Terms of Service | Galactus DB"
   quote = "We install Galactus DB updates and renewed licences in a maintenance window"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.client_side_caching"
@@ -325,7 +325,7 @@ notes = "Vendor self-assessed in PR #144. gdb.dump hot-dumps a database while it
   title = "Backup, restore and transfer | Galactus DB"
   quote = "gdb.dumpToBackup() run alongside reads and writes"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.cluster_rebalancing"
@@ -340,28 +340,28 @@ notes = "Vendor self-assessed. In Nebula Cluster the cluster moves copies of dat
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "Add a server and enable it, and copies move onto it until the servers are even."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/nebula/servers"
   title = "Servers | Galactus DB"
   quote = "When one server holds at least two more copies than another, a copy is moved."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/nebula/property-shards"
   title = "Property shards | Galactus DB"
   quote = "The database's properties are then evened out over all of them, a part at a time, while it is read and written."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/nebula"
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "Nebula Cluster is in early access."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.data_distribution"
@@ -376,28 +376,28 @@ notes = "Vendor self-assessed. Nebula Cluster shards a database's property value
   title = "Property shards | Galactus DB"
   quote = "Property shards spread them over groups of servers, so that a database can be larger than one server's disk while its structure and every index stay together."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/nebula/property-shards"
   title = "Property shards | Galactus DB"
   quote = "Each property shard is a group of servers with its own leader, placed, repaired and moved by the cluster like a database."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/nebula/property-shards"
   title = "Property shards | Galactus DB"
   quote = "Property shards are a preview in Nebula 3.0.0-alpha.1"
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/nebula"
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "Nebula Cluster is in early access."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.high_availability"
@@ -412,35 +412,35 @@ notes = "Vendor self-assessed. Two mechanisms. In the released product a replica
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "When one is lost, another takes over within seconds and every acknowledged write is still there."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/nebula"
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "In a cluster the servers settle it between themselves: a write was accepted 2.6 seconds after we killed the leader."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/nebula"
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "Nebula Cluster is in early access."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/operations/replicas"
   title = "Replica databases | Galactus DB"
   quote = "Use it to serve reads and reports, as a standby"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/operations/replicas"
   title = "Replica databases | Galactus DB"
   quote = "PROMOTE turns a replica into an ordinary database. It stops following and accepts writes."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.query_distribution"
@@ -455,35 +455,35 @@ notes = "Vendor self-assessed. In Nebula Cluster every server takes any request 
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "Point your application at any server, or at all of them behind a load balancer."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/nebula"
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "A write that reaches a server which does not lead is carried to the leader and answered on the same connection."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/nebula/connect"
   title = "Connect applications | Galactus DB"
   quote = "A read sees every write acknowledged before it, on whichever server it runs."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/nebula/property-shards"
   title = "Property shards | Galactus DB"
   quote = "A statement that reads a property of many rows asks for them a few hundred rows at a time."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/nebula"
   title = "Nebula Cluster: a graph database that stays up | Galactus DB"
   quote = "Nebula Cluster is in early access."
   verified = "matched"
-  checked = "2026-11-20"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.replication_support"
@@ -498,7 +498,7 @@ notes = "Vendor self-assessed in PR #144. Read-only replicas on the same instanc
   title = "Replica databases | Galactus DB"
   quote = "A replica is a read-only copy of another database: on the same instance from version 1.4.0, and on another instance from version 1.6.5."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.data_types_defined"
@@ -513,7 +513,7 @@ notes = "Vendor self-assessed in PR #144. Lists, maps, points, temporal values a
   title = "Spatial, temporal and decimal values | Galactus DB"
   quote = "Points, temporal values and exact decimals can be stored, queried, indexed where supported, and encoded over Bolt. The value overview covers scalars, lists and maps."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.logging_auditing"
@@ -528,7 +528,7 @@ notes = "Vendor self-assessed in PR #144. JSON logs with a threshold set by GDB_
   title = "Server configuration | Galactus DB"
   quote = "JSON log threshold: debug, info, warn, error, critical"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.object_graph_mapper"
@@ -557,9 +557,9 @@ notes = "Vendor self-assessed in PR #144. The documentation names 2.5.0, the cur
   [[claims.sources]]
   url = "https://galactusdb.com/docs"
   title = "Galactus DB documentation | Galactus DB"
-  quote = "The current release, Galactus DB 2.5.0, is published on Docker Hub"
+  quote = "The current release, Galactus DB 2.7.0, is published on Docker Hub"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.binary_protocol"
@@ -572,9 +572,9 @@ notes = "Vendor self-assessed in PR #144. Clients connect over Bolt."
   [[claims.sources]]
   url = "https://galactusdb.com/docs/integrations/bolt"
   title = "Connect with a Galactus DB driver | Galactus DB"
-  quote = "Version 0.2 speaks Bolt 5.0 to 5.4 with a Bolt 4.4 fallback"
+  quote = "Version 0.3 speaks Bolt 5.0 to 5.4 with a Bolt 4.4 fallback"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.cli"
@@ -589,7 +589,7 @@ notes = "Vendor self-assessed in PR #144. Clients connect over Bolt through a dr
   title = "Galactus DB documentation | Galactus DB"
   quote = "Deploy Galactus DB with container images, connect your applications over Bolt, and query connected data with Cypher."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.gui"
@@ -604,14 +604,14 @@ notes = "Vendor self-assessed in PR #144. Explorer is a browser workbench and St
   title = "Galactus DB Explorer | Galactus DB"
   quote = "Explorer is the web workbench for Galactus DB."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/station"
   title = "Galactus DB Station | Galactus DB"
   quote = "Galactus DB Station is a desktop app for Windows, macOS and Linux."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.multi_database"
@@ -624,9 +624,9 @@ notes = "Vendor self-assessed in PR #144. SQL tables with typed rows are held as
   [[claims.sources]]
   url = "https://galactusdb.com/docs/tables"
   title = "Tables and SQL | Galactus DB"
-  quote = "A node property can hold a TABLE : typed rows with a primary key, indexes and constraints, read and changed with SQL."
+  quote = "A node or relationship property can hold a TABLE : typed rows with a primary key, indexes and constraints, read and changed with SQL."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.graph_native_data"
@@ -641,7 +641,7 @@ notes = "Vendor self-assessed in PR #144. Index-free adjacency in a storage engi
   title = "Graph database with SQL tables and vector search | Galactus DB"
   quote = "It has true index-free adjacency: every node points straight at its relationships"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.rest_api"
@@ -656,7 +656,7 @@ notes = "Vendor self-assessed in PR #144. Bolt is the only client protocol; the 
   title = "Galactus DB documentation | Galactus DB"
   quote = "Deploy Galactus DB with container images, connect your applications over Bolt, and query connected data with Cypher."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.query_language"
@@ -671,7 +671,7 @@ notes = "Vendor self-assessed in PR #144. Cypher (a read/write subset with exten
   title = "Cypher query language | Galactus DB"
   quote = "GDB implements a read/write subset of Cypher, plus documented extensions such as element indexes and shared uniqueness."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.granular_locking"
@@ -686,7 +686,7 @@ notes = "Vendor self-assessed in PR #144. Writes to a database run one at a time
   title = "Transactions and concurrency | Galactus DB"
   quote = "A write statement or an open write transaction has exclusive access for writing, so other writers wait for it to finish, in the order they arrived."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.multiple_isolation_levels"
@@ -701,7 +701,7 @@ notes = "Vendor self-assessed in PR #144. Read committed for single statements, 
   title = "Transactions and concurrency | Galactus DB"
   quote = "reads one snapshot from BEGIN to COMMIT : every statement sees the database as it was when the transaction began (repeatable read)."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.read_committed_transaction"
@@ -716,7 +716,7 @@ notes = "Vendor self-assessed in PR #144. A read sees the last committed state a
   title = "Transactions and concurrency | Galactus DB"
   quote = "It reads the last committed state, and never a transaction's uncommitted writes."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.transaction_support"
@@ -731,7 +731,7 @@ notes = "Vendor self-assessed in PR #144. Atomic statements and explicit multi-s
   title = "Transactions and concurrency | Galactus DB"
   quote = "Each updating statement is atomic: it succeeds as a whole or rolls back. Use an explicit driver transaction when several statements must commit together."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.constraints"
@@ -746,7 +746,7 @@ notes = "Vendor self-assessed in PR #144. Uniqueness, existence, node key and pr
   title = "Constraints and shared uniqueness | Galactus DB"
   quote = "A uniqueness constraint guarantees no two nodes with a given label share a value for a property."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.schema_support"
@@ -761,7 +761,7 @@ notes = "Vendor self-assessed in PR #144. Tables are declared with typed columns
   title = "Table definitions | Galactus DB"
   quote = "Primary key id INTEGER PRIMARY KEY, or PRIMARY KEY (a, b); its columns are NOT NULL"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.secondary_indexes"
@@ -776,14 +776,14 @@ notes = "Vendor self-assessed in PR #144. Property, range, composite, relationsh
   title = "Indexes and constraints | Galactus DB"
   quote = "Relevance-ranked text search over a string property Full-text index"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
   [[claims.sources]]
   url = "https://galactusdb.com/docs/indexes"
   title = "Indexes and constraints | Galactus DB"
   quote = "Nearest-neighbour over embedding vectors Vector index"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.server_side_procedures"
@@ -798,7 +798,7 @@ notes = "Vendor self-assessed in PR #144. A built-in procedure library (graph al
   title = "Procedure directory | Galactus DB"
   quote = "gdb.dijkstra, gdb.astar, gdb.pageRank, gdb.degree Live graph algorithms"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.triggers"
@@ -813,7 +813,7 @@ notes = "Vendor self-assessed in PR #144. Subscriptions with selectors are trigg
   title = "Subscriptions | Galactus DB"
   quote = "With selectors it is a trigger queue that delivers only the label, label-property and relationship changes it names."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.authentication"
@@ -828,7 +828,7 @@ notes = "Vendor self-assessed in PR #144. Users and passwords, with TLS on the B
   title = "Users, roles and database permissions | Galactus DB"
   quote = "the server accepts TLS on the Bolt port, for native Bolt and for Bolt over WebSocket"
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.authorization"
@@ -843,7 +843,7 @@ notes = "Vendor self-assessed in PR #144. Roles and grants per database and grap
   title = "Users, roles and database permissions | Galactus DB"
   quote = "The analyst can read the whole analytics graph, but cannot write it, read another database without a grant, or administer users."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "features.data_encryption"
@@ -858,4 +858,4 @@ notes = "Vendor self-assessed in PR #144. On Galactus Cloud disks and backups ar
   title = "Galactus Cloud Data Processing Agreement | Galactus DB"
   quote = "disks are encrypted at rest with AES-256; backups are encrypted at rest in S3 and transferred over TLS."
   verified = "matched"
-  checked = "2026-11-17"
+  checked = "2026-12-21"

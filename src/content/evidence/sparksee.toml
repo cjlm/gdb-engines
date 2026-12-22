@@ -17,7 +17,7 @@ notes = "Confirms current value; Sparsity Technologies' own user manual states t
   title = "Sparksee User Manual"
   quote = "Sparksee is distributed under a proprietary license considering the following variables:"
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "released"
@@ -47,7 +47,7 @@ notes = "Confirms current value."
   title = "Sparksee (graph database) - Wikipedia"
   quote = "Sparksee (formerly known as DEX) is a high-performance and scalable graph database management system written in C++."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
 
 [[claims]]
 field = "embeddable"
@@ -58,8 +58,8 @@ checked = "2026-11-03"
 notes = "The vendor site says Sparksee is embedded in the application with no server tier."
 
   [[claims.sources]]
-  url = "https://www.sparsity-technologies.com/"
+  url = "https://www.sparsity-technologies.com/sparksee"
   title = "Sparsity Technologies"
-  quote = "Embedded in your application — no server tier, no network hop."
+  quote = "Six reasons teams choose an embedded graph store over a clustered one."
   verified = "matched"
-  checked = "2026-11-03"
+  checked = "2026-12-21"
